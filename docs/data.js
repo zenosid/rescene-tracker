@@ -1,5 +1,5 @@
 const SITE_DATA = {
-  "generated_at": "2026-11-29 21:17",
+  "generated_at": "2026-11-30 05:04",
   "operator_contact": "네이버 카페 '리시안셔스' '첸드' 쪽지",
   "refresh_interval_minutes": 30,
   "archive": [
@@ -418020,34 +418020,19 @@ const SITE_DATA = {
     "apple_music_jp": [],
     "flo": [
       {
-        "rank": 6,
+        "rank": 10,
         "song_title": "With",
         "artist_text": "RESCENE (리센느)RESCENE (리센느)",
-        "checked_at": "2026-11-29 15:10",
+        "checked_at": "2026-11-30 05:04",
         "change": {
-          "kind": "same"
+          "kind": "down",
+          "delta": 4
         }
       }
     ]
   },
   "schedule": {
     "upcoming": [
-      {
-        "date": "2026-11-29",
-        "type": "기타",
-        "title": "🎉 HAPPY MINAMI DAY (All Day)",
-        "note": "출처: Mnet Plus 공식 스케줄",
-        "is_estimated": false,
-        "mention_count": 1
-      },
-      {
-        "date": "2026-11-29",
-        "type": "팬사인회",
-        "title": "[PULSE] 대면/영상통화 팬사인회 by WHOSFAN (05:00 AM)",
-        "note": "출처: Mnet Plus 공식 스케줄",
-        "is_estimated": false,
-        "mention_count": 1
-      },
       {
         "date": "2026-12-01",
         "type": "기타",
@@ -418106,6 +418091,22 @@ const SITE_DATA = {
       }
     ],
     "past": [
+      {
+        "date": "2026-11-29",
+        "type": "기타",
+        "title": "🎉 HAPPY MINAMI DAY (All Day)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2026-11-29",
+        "type": "팬사인회",
+        "title": "[PULSE] 대면/영상통화 팬사인회 by WHOSFAN (05:00 AM)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
       {
         "date": "2026-11-27",
         "type": "기타",
@@ -420528,42 +420529,42 @@ const SITE_DATA = {
       "type": "데뷔",
       "name": "데뷔 3주년",
       "date": "2027-03-26",
-      "d_day": 117
+      "d_day": 116
     },
     {
       "type": "생일",
       "name": "원이 생일",
       "member": "원이",
       "date": "2027-05-25",
-      "d_day": 177
+      "d_day": 176
     },
     {
       "type": "생일",
       "name": "미나미 생일",
       "member": "미나미",
-      "date": "2026-11-29",
-      "d_day": 0
+      "date": "2027-11-29",
+      "d_day": 364
     },
     {
       "type": "생일",
       "name": "리브 생일",
       "member": "리브",
       "date": "2027-10-11",
-      "d_day": 316
+      "d_day": 315
     },
     {
       "type": "생일",
       "name": "메이 생일",
       "member": "메이",
       "date": "2027-08-19",
-      "d_day": 263
+      "d_day": 262
     },
     {
       "type": "생일",
       "name": "제나 생일",
       "member": "제나",
       "date": "2027-11-27",
-      "d_day": 363
+      "d_day": 362
     }
   ],
   "trophies": [
