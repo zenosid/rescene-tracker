@@ -1,5 +1,5 @@
 const SITE_DATA = {
-  "generated_at": "2026-11-30 11:19",
+  "generated_at": "2026-11-30 15:50",
   "operator_contact": "네이버 카페 '리시안셔스' '첸드' 쪽지",
   "refresh_interval_minutes": 30,
   "archive": [
@@ -418767,13 +418767,13 @@ const SITE_DATA = {
     "apple_music_jp": [],
     "flo": [
       {
-        "rank": 10,
+        "rank": 9,
         "song_title": "With",
         "artist_text": "RESCENE (리센느)RESCENE (리센느)",
-        "checked_at": "2026-11-30 05:04",
+        "checked_at": "2026-11-30 15:50",
         "change": {
-          "kind": "down",
-          "delta": 4
+          "kind": "up",
+          "delta": 1
         }
       }
     ]
