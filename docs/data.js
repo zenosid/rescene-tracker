@@ -1,5 +1,5 @@
 const SITE_DATA = {
-  "generated_at": "2026-12-02 10:32",
+  "generated_at": "2026-12-02 23:13",
   "operator_contact": "네이버 카페 '리시안셔스' '첸드' 쪽지",
   "refresh_interval_minutes": 30,
   "archive": [
@@ -7,6 +7,994 @@ const SITE_DATA = {
       "date": "2026-12-02",
       "date_display": "2026년 12월 02일",
       "items": [
+        {
+          "title": "합정역 점령한 리센느 | 생일 서포트 목표치 260퍼센트 이상 달성하....",
+          "link": "https://blog.naver.com/ddobotnews/224501648416",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 네이버보다 빠른 뉴스",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "12월 최신 걸그룹댄스반｜RESCENE(리센느) ‘With’ 안무 배우기｜노원 ....",
+          "link": "https://blog.naver.com/sejin9733/224501652685",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 노원댄스학원 No.1 데프댄스스쿨",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "편의점 신상 털기! 리센느 빵(제나의 딸기잼샌드, 리브의 초코호떡) ....",
+          "link": "https://blog.naver.com/mj840123/224501654164",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 내가사랑하는바다♡",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "리브",
+            "제나"
+          ]
+        },
+        {
+          "title": "안원잘부, 2026 대한민국 최고 인기 크리에이터 1위…원이가 만든 대....",
+          "link": "https://blog.naver.com/yojeum_-/224501654912",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 요즘 뭐지",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "[영화리뷰] 리센느 덕심으로 다녀온 디즈니 <헥스 마녀왕국> 솔직 후....",
+          "link": "https://blog.naver.com/kaisar82/224501671816",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 카이사르님의 블로그",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 유튜브 연말결산 4개 부문, 원이 1위와 러브 어택 3위 비교",
+          "link": "https://blog.naver.com/manox67/224501682589",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 마린파파님의 블로그",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이 프로필 나이 본명, 안원잘부 구독자 247만 명의 거제 소....",
+          "link": "https://blog.naver.com/leechanhyun_/224501693062",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 한 사람의 생애, 그 시대의 기록.",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "러브어게인, 리센느 제나 첫 피처링, 한해 문세윤이 함께한 노래 가....",
+          "link": "https://blog.naver.com/awesome-7-/224501720024",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 오늘의 시그널",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "제나"
+          ]
+        },
+        {
+          "title": "리센느, 단독 콘서트 멤버십 번호 사전 인증 방법",
+          "link": "https://blog.naver.com/under_01-/224501742386",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 기억의 파편",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이 오프숄더 니트 착장 정보",
+          "link": "https://blog.naver.com/cutebunnyzip/224501776795",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · COLLECTION ꔫ˖♡",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 안원잘부 한 달 만에 돌아왔다! 그런데 댓글창이 국민 단톡....",
+          "link": "https://blog.naver.com/gukifather/224501778965",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · ISSUE PICKER",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 갤 갤러리 멤버 인기 순위 궁금증.. 비인기 멤버가 한 명도 ....",
+          "link": "https://blog.naver.com/hamart_kpop/224501814094",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · hamart_kpop",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "신라공주가 미니 원피스 입었네.. 리본 드레스 입은 리센느 제나",
+          "link": "https://blog.naver.com/danicok/224501827511",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 다은이랑 연애하자",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "제나"
+          ]
+        },
+        {
+          "title": "피디니무의 한마디로 시작된 리센느 까엉이의 예민 버튼",
+          "link": "https://blog.naver.com/luckysmi1803/224501832362",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 범고래",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "충주맨까지 제쳤다? 유튜브 구독자 증가 1위에 오른 리센느 원이, 역....",
+          "link": "https://blog.naver.com/enterscope/224501821541",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 엔터스코프",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "“회색니트 이렇게 입자...” 입덕을 부르는 리센느 제나의 인생네....",
+          "link": "https://blog.naver.com/ssol_look/224501849717",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 쏠룩의 쏠쏠한 패션,뷰티 스토리",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "제나"
+          ]
+        },
+        {
+          "title": "\"이 무대는 네가 만든거야\" 리센느 원이 LOVE ATTACK·백화요란 4K",
+          "link": "https://blog.naver.com/jgi92/224501854675",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 탐정냥의 이슈노트",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "미나미의 메론빵 구매후기",
+          "link": "https://blog.naver.com/guswls1302_/224501860661",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · Love디엔드의행복한블로그",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "도미노 피자 50% 할인 도미노피자 1+1 할인 포장할인 메뉴추천 리센느....",
+          "link": "https://blog.naver.com/1023cdh/224501863773",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 동그리의 맛있는 일상",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이는 누구? 거제 야호부터 2026 유튜브 인기 크리에이터 1위....",
+          "link": "https://blog.naver.com/rightnwrong/224501867914",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · TREND & INSIGHT",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "돌아온 안원잘부 리센느 메이 원이 리브 미나미 제나 옷 정보",
+          "link": "https://blog.naver.com/trend___reader/224501868417",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · Trend Magazine",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "원이",
+            "리브",
+            "미나미",
+            "메이",
+            "제나"
+          ]
+        },
+        {
+          "title": "리브 바보 아니다",
+          "link": "https://cafe.naver.com/prodream9/58695",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 공식 팬카페 '리마인(REMINE)'",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "리브"
+          ]
+        },
+        {
+          "title": "리브 활동별 변천사",
+          "link": "https://cafe.naver.com/prodream9/58698",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 공식 팬카페 '리마인(REMINE)'",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "리브"
+          ]
+        },
+        {
+          "title": "안원잘부에서 무심코 드러난 리센느 리브의 평소 행실",
+          "link": "https://cafe.naver.com/prodream9/58712",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 공식 팬카페 '리마인(REMINE)'",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "리브"
+          ]
+        },
+        {
+          "title": "To. 세상에서 가장 빛나는 리센느(RESCENE)에게",
+          "link": "https://cafe.naver.com/prodream9/58713",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 공식 팬카페 '리마인(REMINE)'",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "RESCENE 리센느 (원이+리브+미나미+메이+제나) 를 응원합니다",
+          "link": "https://cafe.naver.com/re5cene/135990",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "원이",
+            "리브",
+            "미나미",
+            "메이",
+            "제나"
+          ]
+        },
+        {
+          "title": "미나미 나이대별 영상",
+          "link": "https://cafe.naver.com/prodream9/58718",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 공식 팬카페 '리마인(REMINE)'",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "리브 시",
+          "link": "https://cafe.naver.com/prodream9/58719",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 공식 팬카페 '리마인(REMINE)'",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "리브"
+          ]
+        },
+        {
+          "title": "RESCENE (리센느) Pretty Girl Cover. 베망청파 (베베리x망개x청미x파니)",
+          "link": "https://cafe.naver.com/bongttajeong/3400",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 고봉 따라 정상까지 :: 스트리머 촌장고봉 팬카페",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "cu갔더니 리센느 빵이..",
+          "link": "https://cafe.naver.com/re5cene/136093",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "할리스 리센느 굿즈 스페셜팩 오픈해봤습니다~",
+          "link": "https://cafe.naver.com/re5cene/136107",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "통편집 됐던 원이의 첫 시구 연습 장면",
+          "link": "https://cafe.naver.com/re5cene/136115",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "12.3 리센느빵",
+          "link": "https://cafe.naver.com/cantsb/3772431",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 국내1위 다이어트 커뮤니티 씨씨앙(식단,운동,후기,헬스,체험단)",
+          "time": "23:13",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 라방을 무한도전처럼 편집했더니...",
+          "link": "https://www.youtube.com/watch?v=jPUWmJJQW74",
+          "source_type": "youtube_collab",
+          "source_name": "리센느에서 일하는 사람",
+          "time": "23:13",
+          "category": "외부컨텐츠",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 ‘안원잘부’ 올해 유튜브 한국 최고 크리에이터 선정 - 미디어오늘",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1IWlk0MTN6MFFxcEtjd19xYUtBSjE2eUh0aDhLS2E4X1hCT2FuWVlob3BsVnhGakFOLVlYOVdYc09vXzNUR1BrTVUxRFZ3LWtsNnpIMnNBTXZ3QS1QMHZCRl8tcFdvMFcxRDRGeDFrYUk?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "21:00",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느, 얼마나 바빴으면..컴백 한 달 전부터 '낮잠 콘텐츠' 촬영 - 스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xMWY3SFJ3Zllyc1RDdDdndVU1Yk10RlFlb1o1TUt6WlJMdHpZb1BEd3BkQ3V6MVAxREpsMlZnZ0c1NjVtTTZIaVIyVHYyQVBrT3JNd2J0aTBQb0NKNlFoUFNLb2dPNGpOTUdZUXpZRDB6emc?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "19:55",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "올해 인기 유튜브 창작자 1위는 걸그룹 리센느 '원이 채널' - 아이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxdU1nNTFRVWlnOUlnQWV1UVZfNjM4WlFCSVdZdWtJMnZTZmxPazU3NndOVmttdFh4YTFSUUlicTZWZzR4S0VFcUNVVQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "19:37",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "유튜브 연말 결산, 리센느 4개 부문 석권… 인기곡 10곡 중 9곡은 여성 아티스트 - 아이러브PC방",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1NY0ZtN1gwb0p0Z3JJWkJ1dmtOUDM1VVowcWZ6WFpKZGZBanJ4NFFYeTgwR3owN2RFM1JuSVVtcGpQa19jRDh0dGV2Vkplcy1RR0s4MjlWcXhPY2VUczdoOVZKX3ppcFFwY1k3Y1hQMA?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "18:42",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 역주행에 AI 음원 돌풍도…2026 유튜브 최고의 순간은 - MTN 머니투데이방송",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBmcXN3T2pUUUNZMUtZejF6bFNNdDNqVkNtN0pjMzZYNHBNWVV0UHZFS0hGTGtWNnM3bGI2SXY0MU9Pa1NJZjNuYnFMbEVwYi05WUtFSDJsRmJLRGNON0tV?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "18:00",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "‘충주맨’ 김선태도 제쳤다…올해 유튜브 최고 인기 크리에이터는 ‘원이’ - 디지털데일리",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBXYV9uaEFOVUpWTUxhSjdMUm0zV2ttb3E1NVE4dHpVVGxDVnNMT2tMYVUxNVhvV1dwR1pmOWI4bmJOdXBfX3V2Zzd1MGs3czFVTVYybXJPWGh6WFhFLTRZZ01YZ1Q?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "17:50",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "🩶🫶🩶",
+          "link": "https://www.youtube.com/watch?v=bwwaV0vdYKs",
+          "source_type": "youtube",
+          "source_name": "RESCENE 공식 유튜브",
+          "time": "17:00",
+          "category": "자체컨텐츠",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "모니브, 걸그룹 리센느 유튜브 PPL로 ‘제로지 베개’ 매출 3000% 증가",
+          "link": "https://www.fashionbiz.co.kr/article/231551",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "16:58",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느, 20시간 만에 357만 조회수…'국민 단톡방'으로 진화한 팬덤 문화...",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=632650",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "16:30",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이, ‘충주맨’ 김선태 제치고 올해 최고 인기 유튜버",
+          "link": "https://www.hani.co.kr/arti/culture/music/1290197.html",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "16:30",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느, 20시간 만에 357만 조회수…‘국민 단톡방’으로 진화한 팬덤 문화 [연말 결선] - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JMnZDdGpwRHpyd1o0M1lnZE1tVXU5c0todFhjbGx0OGdWZGV0bkhSRmdDekNSVG9IY0Q0bXVJdTJjSm9DUUZvUURHZk80cVhuWWtjWVNOeTc4R2xzWkJiM0hKTUNBYkpw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "16:29",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "채널 하나로 ‘인생 역전’…리센느→김선태→서인영, 2026년 ‘大역전’ 크리에이터 ★들 [종합] - MHN스포츠",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMWllzRE9KY255Mmx6Q2RRZFhwTWxWb0ctdnN2QVZVVVUzUW5ad0FzR1l2by1XSk9FR24ybmtPc3hJWTJfSzc0Mm1hQlBHbVkySXdGWENaYjh3WTJ3TnZFSzJBcw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "15:46",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "유튜브 2026 연말 결산, 올해의 크리에이터는 '리센느 원이'…채널이 음...",
+          "link": "https://www.the-pr.co.kr/news/articleView.html?idxno=63587",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "15:20",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "‘리센느’ 원이, 올해 유튜브 최고 인기 크리에이터 1위…2위는 ‘충주...",
+          "link": "https://biz.heraldcorp.com/article/10956883?ref=naver",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "15:06",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "올해 유튜브는 리센느 판···크리에이터 1위·인기곡 3위 [가요판] - 스포츠경향",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ma25URWYzbVdVV1ZKbkc5eVNtTmhMTHYwVkcyd2dFekVtRG1PMW5uX1JxUWVra2ZPTkY3ekJwcU0tbW5rdEpOTVBxRnczQkZMdnExX1JOdkJaVms5X2fSAWNBVV95cUxOZnRKbzdVR0JOM1VSSUxJdVpTRHliQk9hcVFHQ3psdkJteHVWU09TTm9URFBJekpjbFc2SEhrdkdpUm9qaGNlMHhzOGM2ODlNVm94WGZwSk5Fb0JDVjZkZDIxUG8?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "14:59",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이, 유튜브 올해 인기 크리에이터 1위 - 한국일보",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wdkstbEhEdTFzY1hYZ3pnczVKYjF3Mi15S18zZ0JSbTM0ajg2VTRNXzlFMlBHMTFiR21qNTBlOUFpMHc0SXk5eUMwYl9jRmpxdWFYR3phQmE3QlhyNXNFSWNBTDVqUnN0Y3F6amVn?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "14:57",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "모니브 ‘제로지 베개’, “얼굴 안 눌린다” 리센느 호평에 매출 30배 ...",
+          "link": "https://www.thepowernews.co.kr/view.php?ud=2026120214412126189aeda69934_7",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "14:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "모니브 ‘제로지 베개’, 리센느 유튜브 노출 후 자사몰 매출 약 30배 증가 - 일간스포츠",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lSkNwZl9nZVRyVmV6R01xY011QjFpeExkYUpHU2NudEJDUkEtbUZLWVQwQTlsSjdPM0Vwei1zZXdqVjdBdnZSYXNzWXJFUHBPdmRGTlNDTVJDcE0?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "14:16",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "모니브 ‘제로지 베개’, 리센느 유튜브 노출 후 자사몰 매출 약 30배 증...",
+          "link": "https://isplus.com/article/view/isp202612020212",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "14:16",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "모니브, 걸그룹 리센느 유튜브 PPL로 ‘제로지 베개’ 매출 30배 급증",
+          "link": "https://www.kbsm.net/news/view.php?idx=544288",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "13:50",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느·아일릿·코르티스부터 “자려고 누웠는데” 양의지까지…팬덤...",
+          "link": "https://www.sportsseoul.com/news/read/1653778?ref=naver",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "13:47",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느·아일릿·코르티스부터 “자려고 누웠는데” 양의지까지…팬덤이 움직이면 뜬다! - 스포츠서울",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBpbEJKc3pTMzh5WElyVmhnUk9QeXpQemFkc0luMHZ2eWdvUTJQbm9mTE84eXJhb0pJWGNrY0FoOUhibXJjMFR2OVpkQXZPbHAzRE9jRWo1d0M?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "13:46",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이, 유튜브 올해의 크리에이터 1위…최고 인기곡은 하츠투하츠...",
+          "link": "https://www.dailian.co.kr/news/view/1722430/?sc=Naver",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "13:31",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 유튜브 올해의 크리에이터 1위…최고 인기곡은 하츠투하츠 '루드!' - 데일리안",
+          "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPZ19ualk5blpkMTF2TjE1X2dYb0lCX3VFa3VGaW1acFRLRUtBVDFXRlpyVGFEQjRlVWZxY3pZTmhMb0xHNmpObl9pREExSlpOMC1kTWdTYWFMRnpLNEIzS21tbmlHWXlxeURqenhTWVkxNkxlckR2M2xKdjNScjdFMDFzd0k3c3M3cmRHa2lmRzFQcmRvclNRNVhpekdUZ3BqeFR1VTdlcHRqZXpvV1NrLXh2NjU5Q2o0RlNZZHNoemRrTDVKd3U3LWZUMlM2MWVWVkcxSl9yWlJsMWxUdVVGMTFZcFNZUGdJelZ6cy1HWUF1V25rTmxWcE01d0Q5S0l0RHpnNEUxTUs2ZFRZOGJKUV84ZFRwUDA?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "13:30",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "From Rescene to Katseye: K-pop makes its mark on YouTube’s 2026 trends",
+          "link": "https://www.koreajoongangdaily.com/entertainment/from-rescene-to-katseye-kpop-makes-its-mark-on-youtubes-2026-trends/13001948",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "13:02",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이, 유튜브 정상…멤버 제나도 터졌다",
+          "link": "https://www.topstarnews.net/news/articleView.html?idxno=16291308",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "12:46",
+          "category": "기타",
+          "members": [
+            "원이",
+            "제나"
+          ]
+        },
+        {
+          "title": "리센느가 물들인 2026 유튜브…연말결산 전 부문 진입 [투데이픽] - 파이낸셜포스트",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xT0J2dzNldmpwQ0hiZW40X0xabUZRTkNZQV94bi01djFkNHdxVlBfclhwVWhiZUdVYktBNEstb0FBQkdOX1U1TndDQnFIa2N6NnM2d1MyOXdyVzFjRy03Q0FKWDlOUTdUNE5HOVhadERLTmY4?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "12:36",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "올해 유튜브 구독자 증가 1위는 리센느 원이…2위는 누구? - 중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nRVZEcVd5TmtVM1NXMmpqNWJnMkpMSVhBT2ROd2I1UklEYzlFaTNLNUd6LUxZaExGQVB4enRnc2FReXVCNzNYQ1hRZ19HdmhQYXRDMTdR?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "11:00",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "'충주맨'도 제쳤다…리센느, 유튜브 인기 크리에이터 1위 - 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iX293SDhjX0ZFcUpEMVZ6OG83N1poWUFLYTNoRUgwS1cyRUpnMGFXbm1IYkJxdlhyVmZvZkZIY1dPWmM4T19Obi1sdmNheUpiQmVsemd6T1ctUQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "10:58",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "\"리센느 앨범, 배달의 민족 주문\"…뜻밖의 손님 '팬덤', 왜 몰렸나 - 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeXFyNGI0aHktcl9pZTYtZDlfdmQ2QVdfWGxjeGJqb1I2RGdSdmpycFpPci1vOWh6di1rQU12aGtPd3YxaFI4SHdlV3k0QkptXzFmQ0Z3eGptU0xxa0xQazR6ZlgzMTd5aDZwWmo5X2VHX21PeDYwUUctNDFLTF9jbA?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "10:55",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 제나·미나미 생일 광고, 합정역 동시 등장…팬심이 만든 풍경 - 지피코리아",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1RMGkxTEkxaXh0Z1ktNURmam1VTzZvcUVRMTZScVNEMW9qVjZTcjYzaGExX2pWWkdtczFKZGVoc21haHhVc1ZRUmhwdnZvTEsxbE1TT0FpN2lfZVRpTmpRYWNydVhWdFVMZmfSAW5BVV95cUxOcmlRdzkxSWpXVmp1Z19acGNJMWZwaVQzQ25zckFsTmYzUWdsU0hRUEJvbV9OS18yVkFvaW5VUGY5NkRzbXlTZnkxMkgyNTBFSTBLUmtQaURLTEd1ZlZSMVRxV3hCeUhhODlzenNDQQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "10:45",
+          "category": "기타",
+          "members": [
+            "미나미",
+            "제나"
+          ]
+        },
+        {
+          "title": "리센느 원이, '2026 유튜브' 씹어먹었다…최고 인기 크리에이터 1위 - SPOTV NEWS",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KUk9kS3plaE9WYVBtYXA1bWlEVXVBeTAtN1otc1A4UUtlV3pEUGZUdTZvZXdDRGR5ZWJJZWRHbGZUZHZac0FGRGtfeGJZdHJjd2VucUdVTlN5MFhuaE1ib2JfWFNJcWRrWlpRRlRFMm0?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "10:28",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "유튜브 올해 인기 크리에이터 1위 '원이 채널'…상위 9곡 女가수 - 연합뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3OXA2NmhCcDZDbGoxeHgyaklaNWNMQnNVVnBTb2trWGFnSzZNenl6NEJNdnF5U0xjbE40bG9DaUdMRFJZR19TOWRTUVF0VWZ1eWNDbkRpT1ZFOTjSAWBBVV95cUxOV1RCSklOSm5jZW9YSDVFWjNRQWJvaTV1UjhxZ3FlaVdWbnpndEV3YVVEM1hqX095NkxxSFY5UzBJMWJGMDR0WEFQYUhuU2h2TE1IbWhTa3liNzZFd0JUXzc?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "10:13",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느, 12월 신인 아이돌 개인 브랜드평판 올킬..1위 원이·2위 제나·3위 미나미 - 브레이크뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA3VEUwbTc5VEtiaWhnODc4cUtfazNqam1RaG5ZNWNhY1NnOGlZS2dNSW1PakdjeXVJdU02YkplOWkzdw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "10:07",
+          "category": "기타",
+          "members": [
+            "원이",
+            "미나미",
+            "제나"
+          ]
+        },
+        {
+          "title": "리센느 다섯 멤버가 줄줄이…신인 아이돌 평판 1~5위 석권 - YTN star",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpQS1XdUNtakFKX3c0MTRBNy12VmlDQXZNTnI2ZElBWFZYbVk5dHRIaWNtaUlQc1U3Q3J2M0ZMcWtjWDF1VlhaaXVwQ3VTVnNaTE14TmNZXy1CeVpMOFo0?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "09:56",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 제나·미나미, 생일까지 팬심 과충전…서포트 250% 돌파 - 앳스타일",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96R0Q1SmlUT2JGRXdwcm81UmJVUU01NkdzUlAxa2o3dDgwN2JaUmVLRHlpOTdoc05WQXJOektIMEZEQXAzUEZQa1ZuX0hXbGZDbGRIbl8xazBvVFVsNmtBYkoyY0tnVW5ncWfSAW5BVV95cUxNeFpDcDJFemRqVzFQUUFqZldrb0xNczVwTklTSGFzZHJBR2tsZjVzaWtBSXVYNjloNEdzaGFFV2l5MElVQzY4OWxWYW9WNVp4RGtqbzJmRlVJSmk2LS1jZ1RySWVIbmtHbTk1bkRXZw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "09:40",
+          "category": "기타",
+          "members": [
+            "미나미",
+            "제나"
+          ]
+        },
+        {
+          "title": "리센느, 유튜브 연말 결산 전 부문 진입 - 아시아경제",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lZGczdi11RXBqQjc4aXgtOFVIZ0tlU09BZUVaWEpsb1VCZmdwLTRPRGVCSVZXMmRGa1puVWs0OVhkejVvTFVmdXU1Y2VGMDk4amI1OHNFYTRfMlRfN2tYdw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "09:38",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "올해 유튜브, 리센느가 물들였다…연말결산 전 부문 석권 - iMBC 연예",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5nUWRrT2p2cFdqUjhrVF90S08tNFE3Q1VFRTZQQmt2QmRjOGxXbVpUeGItcjdOWVpBUWNlaV8yVXJTSXFGVXczOG9kZFJvalJ3MHQyVFYwSExNdWVqc0R5aw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "09:36",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이, 유튜브 2026 결산 '인기 크리에이터' 1위⋯하츠투하츠 최고 인기곡 - 조이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1uVnZaN1QzZVRMQUxiMDZOTjB3TFBmM0R0SjVPalp5eEs3V25pRlVmd0R3NmhQdFB0T2V3QURiSGRRQUlvVldNeFZjSjVLY0k?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "09:26",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느, 2026년 한국 유튜브를 빛낸 크리에이터 1위 등극...노래도 역주행 [핫피플] - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPemgwdWdHczZiWGZMbTh6QXFnSEJEZUFFR3RTaEZtdEtNNDh4WnJldEJBTU5FcU80MnpaVDgtUHdRVVVhNExuNEJXXzlfVGctdHpYbmc5RHdwS3NKcDdxU2ltN0gzODBaMi1tMFcyN2pxcExzeG55UlBEaXRwVmRBb0R1UzFZbS0xT24tWVRZdw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "09:13",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이, “거제 야호~”로 유튜브 ‘2026년 최고 인기 크리에이터’ - 스포츠경향",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4RXNVbnZkbGlSaXpiZExYOFFUVm9kYkJ2Q05UV1BJUVp4ZVJUZ0t3WXQ1X2dNSk5zNnlrUDRWcTlCT1N3WFpGd0xTQjJMczJnX21DUGN5ZG5CU0hORFHSAWNBVV95cUxNRlJlQUtuRmRwTkhJdXE1OG5TWjd2WV82eXlkZno4a2xvQmNsUHlLcE9rV0VjbWdSYTM4bDZHRlFIcjk2VzF3ZjA5cnpCS1NFcVF5eEs4R0xTV1o2bVRHRm15eTQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "09:09",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "‘거제 야호’ 리센느, 2026 ‘유튜브의 퀸’ 등극 - 문화일보",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EMEs2NThpQURuY0hfRkdSY051M2Flck9jWWZKN2Vlcl9ITkVpcmE4d2h5bktjRS0zaG15ZTJCaTZkenlndVVHdVlLWnhXM29Q?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "08:54",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "“합정역이 리센느로 물들었다” 제나·미나미, 15일간 생일 축하 무슨 일? - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5WZFg2MlUyblFPRlF4Yl9ueWxVVHAtanF5cjhJWmh6X0tBTlctYW84a3Q5cDZPbkNoZklkZ0xFaGd3YU9FM2NBMHppRFlfQVRBbmdR?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "08:51",
+          "category": "기타",
+          "members": [
+            "미나미",
+            "제나"
+          ]
+        },
+        {
+          "title": "리센느 제나·미나미, 합정역 전광판 장식 - bnt뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wWEpmVGNvazdCaEx0NEh5dC1hZGFKQ0VWQzZLV29rRnRteW9Scm1yRWJWWmxXZWFvZDJISEQtTWdldVVLcGx5SDlkd3Y2OTYwZmh1aDEya09qZk5sSEdMb1hNSnk?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "08:41",
+          "category": "기타",
+          "members": [
+            "미나미",
+            "제나"
+          ]
+        },
+        {
+          "title": "“합정역이 온통 리센느” - 스포츠경향",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44U1NqVE9WaDVETmZHbjJZRFZOajJ6c01kekpTVWFaSm9lTklhc0ZjTWFqVUY4dTNmX0tXaDlUcXFYRHdYYjhkM2FPdUUyQ0wzc3UxUml6Q3BHcWxBTGfSAWNBVV95cUxQVXZMQlhRQ1NuMTFrWkxDaTRyX2FoT0JkckU5UmhScEFHbDdzakhGVWZHNDlrbVNqMGNEZ0tROWhQeGRDWEp1T25mV09BQkRTNWlscXpmZlM2bFJsYmVsQzZ4QkU?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "08:34",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "유튜브, 26년 빛낸 인기 리스트 공개…리센느 발군 - 와우테일",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB4S1ZQM3Z2dnY2cGU3U0pDWnZqYW80MUJFVjVraTJVLTVwZy1ubGJIdnNBRG9RcDFiYTFGUV92UlgyR21qZDlTUlhLeXl6aEE?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "08:24",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "'거제 야호!'가 부른 리센느 역주행…유튜브 연말 결산도 달궜다 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfdU5OaENlZC1waXM4WjZqQnlkaXNWQThwZXFwZGpMWUR6NUlsS2x5QjlEWEYtSXZyVlk5U2FlLWtaMFdFZy1MOGtJWVE4Q2g2dEw3NjMzM1JDcGg5enZlRdIBeEFVX3lxTE9MTEVQM25TR29lRnlEb2E3RVhzaUQxWC1sQ3BsYXNfTHpBVjBqa0VxMmlObUN5TE91ZEVGUnRVaHlRbHZCU0pfZVV2dExSOWdfVk1YV283eWgzNDFETC15d25DU1FPbTlYV01XaWZPb0Jsem81cS02eQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "08:18",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "[종합] 유튜브 2026년 결산…안원잘부(리센느), 효연, 김선태, 서인영 `최고의 크리에이터` - 마이데일리",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZRXlSSW45UnFaU2lncFJacFk2US1JOWZqek1hN1o5dDNjQTFtSDlZa2JOaDM0bXZLLUNRck1DN3luV2J4R3NtMjBiSVNHaGpBcEFuSEJaZ2d0SHU1UFBBaA?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:58",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "유튜브, 2026년 연말 결산 발표… 리센느 4개 부문 진입·여성 아티스트 강세 - 뉴스탭",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1seEQ3MnM0Rk9KYlhQbWpkQUdUWGUyTjZaMzZJQVFON0lZWjZYNjNXT0RhODZQZFcyWnVHYlVoMXh4azNqMkc0VEsydS1rMkNsOW85Wmw5d1NJeW8zaFJyclRGZDhiWmhSbmg3cg?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:44",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느, 12월 개인 브랜드평판 순위 '사유화'…1~5위 전원 출석 체크 - 지피코리아",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGd1pjLUZvd294YmwzYUF4czBBdXlJbGFHUGJuemJ3VklTZlo3VDRXR2gwd3FVQVd5RTFKM1lsNzdDSGc1MlBVWE1UaVV3bWxzSXpQbVBnaF91S0hOTGJ3UzJPd3J0dnZjTlHSAW5BVV95cUxQamI2NGZDRHJBaDJOVzN5eThNSkVwWDNuU0k5U3F5TWMxbmhHM1ZMUFNrSEJDVG9LMEE1MmpUVGFNbmlXOWV1RjQwd2tPSmVrakZ0dHBMREFZYnU4VVM0Uzh3VzhyaTNFWGhnMXhBUQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:27",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "유튜브 연말 결산, 리센느 전 부문 석권 - bnt뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUVjdCYmM3MW9OUFg1OG9GYXpnTW9vX082TXVxcnUxbERWUl9LYmhjcUNXWU14dDg1ejZEWHRUZ2xydnY1Nm9uTnM4YlpEZUhxR3ZlTF96X0FOdk5OdXlscWhYcmI?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:11",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "유튜브서 대세 입증한 리센느…연간 채널 1위·인기곡 3위 - 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVlctdTJsRnFQajdwbUIzc2FvLXJxczVHc1NFM1h4b28yQ2dMTGpWYjhkbExvRlVHZjJhdldKZGJPWnZIb2pNbC1TMVVrNUNKRnAyV3BXNWlsWjJRZFR0T0JvbU9ycFJVMjU2RGp4aHlNTEhYdXBpdHR2X2lqeURxYw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:00",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이·제나·미나미, 브랜드평판 1~3위 석권 - bnt뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lblNVakNhLWR4TWE4d09uc0hxeG0xdzlBNi1EYWNHWGF4bmN1QmVDal91SWdKc2MwOVcxX1pFU0tjd0pFeWE1UWpiTkhaZkRXbEN4anZYbGdsc2dCWVVnVVZaWks?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "06:45",
+          "category": "기타",
+          "members": [
+            "원이",
+            "미나미",
+            "제나"
+          ]
+        },
+        {
+          "title": "[빅데이터로본다] 신인 아이돌 개인 2026년 12월 브랜드평판... 1위 리센느 원이, 2위 리센느 제나, 3위 리센느 미나미 - 일간투데이",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1keS1nOFUwWFZnWHF6eFJrc1dqYU1CclV5WThuUnNRMjZNMnozQjhsWmx2bXpFSHBEd1JiekcxZnJPN0pEdV9YVWhFUkl3VmpldGlaY0toaXJuN3Z6U2hvb3YxY3dxWTdsYW5N?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "04:27",
+          "category": "기타",
+          "members": [
+            "원이",
+            "미나미",
+            "제나"
+          ]
+        },
         {
           "title": "리센느 공연 예매 일정 장소 티켓 가격.. 첫 단독 콘서트 올림픽홀 ....",
           "link": "https://blog.naver.com/hamart_kpop/224500330475",
@@ -893,6 +1881,29 @@ const SITE_DATA = {
           "category": "기타",
           "members": [
             "전체"
+          ]
+        },
+        {
+          "title": "유튜브, 국내 연말 결산 공개…리센느 전 부문 진입 - 싱글리스트",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9KbXByUGt6Zm5lRE1uZEJYby1NX2JVcDNEQXdtQmUzVlpxWTg1cVY5VGpkZVBrclZ2M2xMUXpfcFpxLWE5dko1OVlqNGpIYXQ5dUJZUDF4dHlxcVE3SGpvY1BFWWRaUQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "17:00",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 제나·미나미, 이번엔 합정역 야호? 나란히 전광판 장식 - 싱글리스트",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5dW1KeHpDQmExVm9abnNWakRaSGNjZXRhbVpkUlVDVWdSNDVoblRKcUgtQmlPbHVfTHlvYUlnN1dRaTlkWUVhUURWTUpNanZYRHc1V2dLekFOR0RPVDd2ZVZ3Qy1Udw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "17:00",
+          "category": "기타",
+          "members": [
+            "미나미",
+            "제나"
           ]
         },
         {
@@ -419418,216 +420429,226 @@ const SITE_DATA = {
   "chart": {
     "melon": [
       {
-        "rank": 5,
+        "rank": 2,
         "song_title": "With",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
-          "kind": "down",
+          "kind": "up",
+          "delta": 3
+        }
+      },
+      {
+        "rank": 6,
+        "song_title": "LOVE ATTACK",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-02 23:13",
+        "change": {
+          "kind": "up",
           "delta": 1
         }
       },
       {
         "rank": 7,
-        "song_title": "LOVE ATTACK",
-        "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
-        "change": {
-          "kind": "down",
-          "delta": 1
-        }
-      },
-      {
-        "rank": 9,
         "song_title": "백화요란 (Inside Out)",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
-        "change": {
-          "kind": "down",
-          "delta": 1
-        }
-      },
-      {
-        "rank": 10,
-        "song_title": "Deja Vu",
-        "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "up",
-          "delta": 1
-        }
-      },
-      {
-        "rank": 17,
-        "song_title": "Pretty Girl",
-        "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
-        "change": {
-          "kind": "down",
           "delta": 2
         }
       },
       {
-        "rank": 35,
+        "rank": 8,
+        "song_title": "Deja Vu",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-02 23:13",
+        "change": {
+          "kind": "up",
+          "delta": 2
+        }
+      },
+      {
+        "rank": 11,
+        "song_title": "Pretty Girl",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-02 23:13",
+        "change": {
+          "kind": "up",
+          "delta": 6
+        }
+      },
+      {
+        "rank": 20,
         "song_title": "Runaway",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
-          "kind": "down",
-          "delta": 10
+          "kind": "up",
+          "delta": 15
         }
       },
       {
-        "rank": 58,
+        "rank": 23,
         "song_title": "Pinball",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
-          "kind": "down",
-          "delta": 9
+          "kind": "up",
+          "delta": 35
         }
       },
       {
-        "rank": 70,
+        "rank": 27,
         "song_title": "Finest Thing",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
-          "kind": "down",
-          "delta": 30
+          "kind": "up",
+          "delta": 43
         }
       },
       {
-        "rank": 87,
+        "rank": 29,
         "song_title": "MEME",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
-          "kind": "down",
-          "delta": 32
+          "kind": "up",
+          "delta": 58
         }
       },
       {
-        "rank": 92,
+        "rank": 46,
         "song_title": "Dragon",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
-          "kind": "down",
-          "delta": 28
+          "kind": "up",
+          "delta": 46
         }
       }
     ],
     "genie": [
       {
-        "rank": 29,
+        "rank": 5,
         "song_title": "With",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
-          "kind": "down",
-          "delta": 23
-        }
-      },
-      {
-        "rank": 33,
-        "song_title": "LOVE ATTACK",
-        "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
-        "change": {
-          "kind": "down",
+          "kind": "up",
           "delta": 24
         }
       },
       {
-        "rank": 40,
-        "song_title": "백화요란 (Inside Out)",
+        "rank": 10,
+        "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
-          "kind": "down",
-          "delta": 17
+          "kind": "up",
+          "delta": 23
         }
       },
       {
-        "rank": 41,
+        "rank": 42,
         "song_title": "Deja Vu",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "down",
-          "delta": 22
+          "delta": 1
+        }
+      },
+      {
+        "rank": 44,
+        "song_title": "Pretty Girl",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-02 23:13",
+        "change": {
+          "kind": "new"
+        }
+      },
+      {
+        "rank": 45,
+        "song_title": "백화요란 (Inside Out)",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-02 23:13",
+        "change": {
+          "kind": "down",
+          "delta": 5
         }
       }
     ],
     "bugs": [
       {
-        "rank": 5,
+        "rank": 2,
         "song_title": "With",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "up",
-          "delta": 1
+          "delta": 3
         }
       },
       {
         "rank": 11,
-        "song_title": "백화요란 (Inside Out)",
-        "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
-        "change": {
-          "kind": "same"
-        }
-      },
-      {
-        "rank": 15,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "up",
-          "delta": 2
-        }
-      },
-      {
-        "rank": 37,
-        "song_title": "Deja Vu",
-        "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
-        "change": {
-          "kind": "down",
-          "delta": 5
-        }
-      },
-      {
-        "rank": 62,
-        "song_title": "Pretty Girl",
-        "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
-        "change": {
-          "kind": "down",
-          "delta": 8
-        }
-      },
-      {
-        "rank": 76,
-        "song_title": "Pinball",
-        "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
-        "change": {
-          "kind": "down",
           "delta": 4
         }
       },
       {
-        "rank": 79,
-        "song_title": "Runaway",
+        "rank": 13,
+        "song_title": "백화요란 (Inside Out)",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
+        "change": {
+          "kind": "down",
+          "delta": 2
+        }
+      },
+      {
+        "rank": 25,
+        "song_title": "Deja Vu",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "up",
           "delta": 12
+        }
+      },
+      {
+        "rank": 54,
+        "song_title": "Pretty Girl",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-02 23:13",
+        "change": {
+          "kind": "up",
+          "delta": 8
+        }
+      },
+      {
+        "rank": 55,
+        "song_title": "Runaway",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-02 23:13",
+        "change": {
+          "kind": "up",
+          "delta": 24
+        }
+      },
+      {
+        "rank": 75,
+        "song_title": "Pinball",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-02 23:13",
+        "change": {
+          "kind": "up",
+          "delta": 1
         }
       }
     ],
@@ -419636,7 +420657,7 @@ const SITE_DATA = {
         "rank": 5,
         "song_title": "With",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "same"
         }
@@ -419645,81 +420666,87 @@ const SITE_DATA = {
         "rank": 6,
         "song_title": "Inside Out",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "same"
         }
       },
       {
-        "rank": 8,
+        "rank": 10,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
-          "kind": "same"
+          "kind": "down",
+          "delta": 2
         }
       },
       {
         "rank": 16,
         "song_title": "Deja Vu",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "same"
         }
       },
       {
-        "rank": 26,
+        "rank": 27,
         "song_title": "Pretty Girl",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
-          "kind": "same"
+          "kind": "down",
+          "delta": 1
         }
       },
       {
         "rank": 47,
         "song_title": "Runaway",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "same"
         }
       },
       {
-        "rank": 54,
+        "rank": 52,
         "song_title": "Pinball",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
-          "kind": "same"
+          "kind": "up",
+          "delta": 2
+        }
+      },
+      {
+        "rank": 117,
+        "song_title": "Finest Thing",
+        "artist_text": "RESCENE",
+        "checked_at": "2026-12-02 23:13",
+        "change": {
+          "kind": "up",
+          "delta": 16
         }
       },
       {
         "rank": 133,
-        "song_title": "Finest Thing",
-        "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
-        "change": {
-          "kind": "same"
-        }
-      },
-      {
-        "rank": 157,
         "song_title": "MEME",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
-          "kind": "same"
+          "kind": "up",
+          "delta": 24
         }
       },
       {
-        "rank": 185,
+        "rank": 163,
         "song_title": "Dragon",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
-          "kind": "same"
+          "kind": "up",
+          "delta": 22
         }
       }
     ],
@@ -419730,70 +420757,78 @@ const SITE_DATA = {
         "rank": 4,
         "song_title": "With",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
+        "change": {
+          "kind": "same"
+        }
+      },
+      {
+        "rank": 12,
+        "song_title": "Inside Out",
+        "artist_text": "RESCENE",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "down",
+          "delta": 2
+        }
+      },
+      {
+        "rank": 68,
+        "song_title": "LOVE ATTACK",
+        "artist_text": "RESCENE",
+        "checked_at": "2026-12-02 23:13",
+        "change": {
+          "kind": "up",
+          "delta": 6
+        }
+      },
+      {
+        "rank": 101,
+        "song_title": "Deja Vu",
+        "artist_text": "RESCENE",
+        "checked_at": "2026-12-02 23:13",
+        "change": {
+          "kind": "up",
           "delta": 1
         }
       },
       {
-        "rank": 10,
-        "song_title": "Inside Out",
-        "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
-        "change": {
-          "kind": "down",
-          "delta": 3
-        }
-      },
-      {
-        "rank": 74,
-        "song_title": "LOVE ATTACK",
-        "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
-        "change": {
-          "kind": "down",
-          "delta": 5
-        }
-      },
-      {
-        "rank": 102,
-        "song_title": "Deja Vu",
-        "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
-        "change": {
-          "kind": "down",
-          "delta": 3
-        }
-      },
-      {
-        "rank": 157,
+        "rank": 160,
         "song_title": "MEME",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "down",
-          "delta": 17
+          "delta": 3
         }
       },
       {
-        "rank": 158,
+        "rank": 165,
         "song_title": "Dragon",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "down",
-          "delta": 20
+          "delta": 7
         }
       },
       {
-        "rank": 176,
+        "rank": 179,
+        "song_title": "Magic (From \"Hexed\"/Korean Single Version)",
+        "artist_text": "RESCENE",
+        "checked_at": "2026-12-02 23:13",
+        "change": {
+          "kind": "new"
+        }
+      },
+      {
+        "rank": 186,
         "song_title": "Finest Thing",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "down",
-          "delta": 13
+          "delta": 10
         }
       }
     ],
@@ -419814,7 +420849,7 @@ const SITE_DATA = {
         "rank": 5,
         "song_title": "With",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "same"
         }
@@ -419823,7 +420858,7 @@ const SITE_DATA = {
         "rank": 10,
         "song_title": "Inside Out",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "same"
         }
@@ -419832,7 +420867,7 @@ const SITE_DATA = {
         "rank": 11,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "same"
         }
@@ -419841,7 +420876,7 @@ const SITE_DATA = {
         "rank": 16,
         "song_title": "Pretty Girl",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "same"
         }
@@ -419854,7 +420889,7 @@ const SITE_DATA = {
         "rank": 3,
         "song_title": "With",
         "artist_text": "리센느",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "same"
         }
@@ -419863,49 +420898,49 @@ const SITE_DATA = {
         "rank": 6,
         "song_title": "백화요란 (Inside Out)",
         "artist_text": "리센느",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "same"
         }
       },
       {
-        "rank": 9,
+        "rank": 11,
         "song_title": "LOVE ATTACK",
         "artist_text": "리센느",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
-          "kind": "up",
-          "delta": 1
-        }
-      },
-      {
-        "rank": 27,
-        "song_title": "Deja Vu",
-        "artist_text": "리센느",
-        "checked_at": "2026-12-02 01:48",
-        "change": {
-          "kind": "up",
-          "delta": 1
-        }
-      },
-      {
-        "rank": 62,
-        "song_title": "Pinball",
-        "artist_text": "리센느",
-        "checked_at": "2026-12-02 01:48",
-        "change": {
-          "kind": "up",
+          "kind": "down",
           "delta": 2
         }
       },
       {
-        "rank": 83,
-        "song_title": "Pretty Girl",
+        "rank": 28,
+        "song_title": "Deja Vu",
         "artist_text": "리센느",
-        "checked_at": "2026-12-02 01:48",
+        "checked_at": "2026-12-02 23:13",
         "change": {
           "kind": "down",
-          "delta": 3
+          "delta": 1
+        }
+      },
+      {
+        "rank": 67,
+        "song_title": "Pinball",
+        "artist_text": "리센느",
+        "checked_at": "2026-12-02 23:13",
+        "change": {
+          "kind": "down",
+          "delta": 5
+        }
+      },
+      {
+        "rank": 87,
+        "song_title": "Pretty Girl",
+        "artist_text": "리센느",
+        "checked_at": "2026-12-02 23:13",
+        "change": {
+          "kind": "down",
+          "delta": 4
         }
       }
     ],
@@ -421806,6 +422841,15 @@ const SITE_DATA = {
       "published_at_raw": "2026-08-11T12:07:49Z"
     },
     {
+      "video_link": "https://www.youtube.com/watch?v=o6ozXTTCowU",
+      "video_title": "지금으로부터 한 달 전, 컴백을 앞둔 리센느는 꽉찬 스케쥴로 인해 쉴틈이 없어졌고, 이후 촬영이 힘들다고 들은 피디는 한 달 후에 올라갈 영상을 미리 촬영하게 되는데…",
+      "author": "@jihunlim598",
+      "text": "둘째아기가 태어나서 며칠전부터 통잠을 자고 있습니다 너무 행복해요!!!! 축하해주세요~~~~우오오오오오오오오!!!",
+      "like_count": 4273,
+      "published_at": "2026-12-02 06:57",
+      "published_at_raw": "2026-12-01T21:57:56Z"
+    },
+    {
       "video_link": "https://www.youtube.com/watch?v=FX5UL98cDPQ",
       "video_title": "RESCENE (리센느) - Deja Vu (Smooth Jazz ver.) | AI Cover",
       "author": "@dongjson2651",
@@ -422389,15 +423433,6 @@ const SITE_DATA = {
       "like_count": 2755,
       "published_at": "2026-07-24 23:24",
       "published_at_raw": "2026-07-24T14:24:12Z"
-    },
-    {
-      "video_link": "https://www.youtube.com/watch?v=kmDGZd1mv7I",
-      "video_title": "RESCENE [PULSE] Highlight Medley",
-      "author": "@frog0angel",
-      "text": "확실한 건 음악성으로 걱정할 일은 앞으로 없을 거란거.. 미쳤네 진짜",
-      "like_count": 2734,
-      "published_at": "2026-10-26 18:08",
-      "published_at_raw": "2026-10-26T09:08:00Z"
     }
   ],
   "all_songs": [
