@@ -1,5 +1,5 @@
 const SITE_DATA = {
-  "generated_at": "2026-12-12 12:57",
+  "generated_at": "2026-12-12 14:23",
   "operator_contact": "네이버 카페 '리시안셔스' '첸드' 쪽지",
   "refresh_interval_minutes": 30,
   "archive": [
@@ -430813,9 +430813,17 @@ const SITE_DATA = {
   "schedule": {
     "upcoming": [
       {
+        "date": "2026-12-12",
+        "type": "방송",
+        "title": "MBC <놀면 뭐하니? '95 서울가요제> (09:30 AM)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
         "date": "2026-12-13",
-        "type": "기타",
-        "title": "2026 MUSIC BANK GLOBAL FESTIVAL IN JAPAN (All Day)",
+        "type": "공연",
+        "title": "2026 뮤직뱅크 글로벌 페스티벌 in JAPAN (All Day)",
         "note": "출처: Mnet Plus 공식 스케줄",
         "is_estimated": false,
         "mention_count": 1
@@ -430831,7 +430839,55 @@ const SITE_DATA = {
       {
         "date": "2026-12-24",
         "type": "기타",
-        "title": "2026 SBS 가요대전 (All Day)",
+        "title": "2026 SBS 가요대전 30th (All Day)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2026-12-29",
+        "type": "기타",
+        "title": "2026 MBC 방송연예대상 (11:50 AM)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2027-02-19",
+        "type": "방송",
+        "title": "2027 RESCENE CONCERT IN SEOUL <NOTES : BLOOMING> (02/19/2027 ~ 02/21/2027)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2027-02-20",
+        "type": "방송",
+        "title": "2027 RESCENE CONCERT IN SEOUL <NOTES : BLOOMING> (02/19/2027 ~ 02/21/2027)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2027-02-21",
+        "type": "방송",
+        "title": "2027 RESCENE CONCERT IN SEOUL <NOTES : BLOOMING> (02/19/2027 ~ 02/21/2027)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2027-03-26",
+        "type": "기타",
+        "title": "🎂 RESCENE 3RD ANNIVERSARY 🎂 (All Day)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2027-05-25",
+        "type": "기타",
+        "title": "🎉 HAPPY WONI DAY (All Day)",
         "note": "출처: Mnet Plus 공식 스케줄",
         "is_estimated": false,
         "mention_count": 1
