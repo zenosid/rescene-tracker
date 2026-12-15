@@ -1,5 +1,5 @@
 const SITE_DATA = {
-  "generated_at": "2026-12-15 18:04",
+  "generated_at": "2026-12-15 18:41",
   "operator_contact": "네이버 카페 '리시안셔스' '첸드' 쪽지",
   "refresh_interval_minutes": 30,
   "archive": [
@@ -434015,6 +434015,22 @@ const SITE_DATA = {
         "date": "2026-12-29",
         "type": "기타",
         "title": "2026 MBC 방송연예대상 (11:50 AM)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2026-12-31",
+        "type": "기타",
+        "title": "2026 MBC 가요대제전 (All Day)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2027-01-31",
+        "type": "팬사인회",
+        "title": "[PULSE] 대면/영상통화 팬사인회 by MUSIC&DRAMA (09:00 AM)",
         "note": "출처: Mnet Plus 공식 스케줄",
         "is_estimated": false,
         "mention_count": 1
