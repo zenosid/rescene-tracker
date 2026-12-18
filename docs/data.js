@@ -1,12 +1,309 @@
 const SITE_DATA = {
-  "generated_at": "2026-12-18 21:10",
+  "generated_at": "2026-12-19 00:53",
   "operator_contact": "네이버 카페 '리시안셔스' '첸드' 쪽지",
   "refresh_interval_minutes": 30,
   "archive": [
     {
+      "date": "2026-12-19",
+      "date_display": "2026년 12월 19일",
+      "items": [
+        {
+          "title": "리센느 제나 리브 챌린지 노래 연애의 조건.. 베스티 멤버 근황, 아....",
+          "link": "https://blog.naver.com/hamart_kpop/224522137592",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · hamart_kpop",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "리브",
+            "제나"
+          ]
+        },
+        {
+          "title": "리센느 CU 띠부씰 190종 예고부터 베스트 밈 수상까지, 오늘의 소식 ....",
+          "link": "https://blog.naver.com/blackeee96/224522145781",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 나이30 첫덕질이 리센느?",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "12월 성수 팝업스토어 리센느 향수 팝업 일정, 위치, 향수 4종 가격 ....",
+          "link": "https://blog.naver.com/jinsun621/224522158309",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 그날의 우리",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 메이 공항패션, 베이지 뽀글이 하이넥 집업 어디꺼인지 닮은....",
+          "link": "https://blog.naver.com/newbleg/224519993878",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · NEWBLE",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "메이"
+          ]
+        },
+        {
+          "title": "[성수 팝업] 디아더스테이지 X 리센느(센둥이) 성수 팝업 자만추 후....",
+          "link": "https://blog.naver.com/wannaeuuem/224522181160",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · WONAGA CHAEWONAGA",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "[브랜드 이야기  6] 향기가 장면이 되는 순간 : 리센느 향수",
+          "link": "https://blog.naver.com/purple2124/224522183321",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 오늘의 장면",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "\"리센느 향수 팝업 디아더스테이지 성수!\" : 일정, 위치, 향수 4종, 멤....",
+          "link": "https://blog.naver.com/hsy306631/224522210284",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 몽글이의 정보창고",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "사나 패딩 정보와 리센느 패딩 가격, 커버낫·MLB 아이돌 겨울 착장 ....",
+          "link": "https://blog.naver.com/hsy950228/224521934391",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 룩픽(Look Pick)",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 향수 가격 16만8천원, 벌써 품절? 디아더스테이지 성수 팝업 ....",
+          "link": "https://blog.naver.com/pjg820125-/224522235770",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · STYLE PICK LAB",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 미나미, 14살에 일본에서 한국으로 온 이유와 오디션 탈락 이....",
+          "link": "https://blog.naver.com/vltm2410/224522170576",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 아하로그",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "노래가 향수가 됐네.. 리센느 향수 4종, 성수 팝업은 27일까지",
+          "link": "https://blog.naver.com/sinaloa_steward/224522079469",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 알렉스피디아",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "카우몰 원이·오너, 같은 대사?",
+          "link": "https://blog.naver.com/golf7931/224522239583",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 취향연구소",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "안원잘부 리센느 향수 THoO, 향수병 특별한 이유",
+          "link": "https://blog.naver.com/experience_archive/224522256218",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · experience_archive님의 블로그",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "cu편의점 빵 리센느 Bake405 콜라보 미나미의 메론빵 맛 리뷰",
+          "link": "https://blog.naver.com/happyday0-0/224522265379",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 다같이 박먹자",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "리센느 향수 10ml 두 개 살까 50ml 하나 살까? 디아더스테이지 가격부....",
+          "link": "https://blog.naver.com/130686_/224522268297",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 뷰티풀한 우주공간",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "권권 2027 RESCENE CONCER 리센느 콘서트 2월19일~21일",
+          "link": "https://cafe.naver.com/joonggonara/1139768301",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 중고나라",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "\"오겡끼데스까~\" 원이 VS 오너 명대사 대결",
+          "link": "https://cafe.naver.com/prodream9/60792",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 공식 팬카페 '리마인(REMINE)'",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "RESCENE워니",
+          "link": "https://cafe.naver.com/bet1x2/2135731",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 배팅월드 - 토토 프로토 스포츠 배팅 분석 카페",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "RESCENE 리센느(원이+리브+미나미+메이+제나)를 응원합니다",
+          "link": "https://cafe.naver.com/re5cene/159781",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "원이",
+            "리브",
+            "미나미",
+            "메이",
+            "제나"
+          ]
+        },
+        {
+          "title": "주간인기상 투표완료❤️❤️(feat. 제나)",
+          "link": "https://cafe.naver.com/re5cene/159817",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "제나"
+          ]
+        },
+        {
+          "title": "[유치부]리센느-프리티걸 | 유아 방송댄스 K-POP 여수 김경숙댄스아카데미",
+          "link": "https://cafe.naver.com/kksdance/3260",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 여수 김경숙 댄스아카데미",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "성수 팝업에서 메이 시그니처 춤",
+          "link": "https://cafe.naver.com/re5cene/159829",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "메이"
+          ]
+        },
+        {
+          "title": "2028학년도 대비 메가패스 × 리센느 플래너",
+          "link": "https://cafe.naver.com/re5cene/159830",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "00:53",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "\"Just Watch RESCENE\" 1 Day After SBS Debate: MBC Crowns Minami Empress & KBS Picks Yoo Jae-suk Pair",
+          "link": "https://www.youtube.com/watch?v=rD2YgrzQyrU",
+          "source_type": "youtube_collab",
+          "source_name": "포커스돌",
+          "time": "00:52",
+          "category": "외부컨텐츠",
+          "members": [
+            "미나미"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "date_display": "2026년 12월 18일",
       "items": [
+        {
+          "title": "리센느 원이·T1 오너·세븐틴 에스쿱스·허성태, '카우몰' 첫번째 참여...",
+          "link": "https://enter.etoday.co.kr/news/view/306891",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "20:26",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느, 데뷔 첫 단콘 '매진 행렬'… 전국 투어로 확대",
+          "link": "https://www.ggilbo.com/news/articleView.html?idxno=1199473",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "20:10",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
         {
           "title": "리센느 도 온다!! 향수 팝업 총정리｜성수 위치·기간·예약",
           "link": "https://blog.naver.com/heo_0529/224521829453",
@@ -437491,28 +437788,30 @@ const SITE_DATA = {
   "chart": {
     "melon": [
       {
-        "rank": 5,
+        "rank": 4,
         "song_title": "With",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
-          "kind": "same"
+          "kind": "up",
+          "delta": 1
         }
       },
       {
-        "rank": 7,
+        "rank": 6,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
-          "kind": "same"
+          "kind": "up",
+          "delta": 1
         }
       },
       {
-        "rank": 9,
+        "rank": 8,
         "song_title": "백화요란 (Inside Out)",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "up",
           "delta": 1
@@ -437522,191 +437821,183 @@ const SITE_DATA = {
         "rank": 11,
         "song_title": "Deja Vu",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "same"
         }
       },
       {
-        "rank": 16,
+        "rank": 14,
         "song_title": "Pretty Girl",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
-          "kind": "same"
+          "kind": "up",
+          "delta": 2
         }
       },
       {
-        "rank": 40,
+        "rank": 26,
         "song_title": "Runaway",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
-          "kind": "down",
-          "delta": 7
+          "kind": "up",
+          "delta": 14
         }
       },
       {
-        "rank": 57,
+        "rank": 37,
         "song_title": "Pinball",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
-          "kind": "down",
-          "delta": 7
+          "kind": "up",
+          "delta": 20
         }
       },
       {
-        "rank": 75,
+        "rank": 44,
         "song_title": "Finest Thing",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
-          "kind": "down",
-          "delta": 13
+          "kind": "up",
+          "delta": 31
         }
       },
       {
-        "rank": 86,
+        "rank": 55,
         "song_title": "MEME",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
-          "kind": "down",
-          "delta": 10
+          "kind": "up",
+          "delta": 31
         }
       },
       {
-        "rank": 93,
+        "rank": 58,
         "song_title": "Dragon",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
-          "kind": "down",
-          "delta": 12
+          "kind": "up",
+          "delta": 35
         }
       }
     ],
     "genie": [
       {
-        "rank": 8,
+        "rank": 10,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
-          "kind": "same"
+          "kind": "down",
+          "delta": 2
         }
       },
       {
-        "rank": 9,
+        "rank": 11,
         "song_title": "With",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
-          "kind": "up",
-          "delta": 1
+          "kind": "down",
+          "delta": 2
         }
       },
       {
-        "rank": 22,
+        "rank": 45,
         "song_title": "Deja Vu",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
-          "kind": "up",
-          "delta": 1
+          "kind": "down",
+          "delta": 23
         }
       },
       {
-        "rank": 23,
+        "rank": 47,
         "song_title": "Pretty Girl",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
-          "kind": "up",
-          "delta": 3
-        }
-      },
-      {
-        "rank": 37,
-        "song_title": "백화요란 (Inside Out)",
-        "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 18:13",
-        "change": {
-          "kind": "up",
-          "delta": 6
+          "kind": "down",
+          "delta": 24
         }
       }
     ],
     "bugs": [
       {
-        "rank": 7,
+        "rank": 8,
         "song_title": "With",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 08:43",
+        "checked_at": "2026-12-19 00:53",
         "change": {
-          "kind": "up",
+          "kind": "down",
           "delta": 1
         }
       },
       {
-        "rank": 13,
+        "rank": 14,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 08:43",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "down",
-          "delta": 2
+          "delta": 1
         }
       },
       {
-        "rank": 20,
+        "rank": 15,
         "song_title": "백화요란 (Inside Out)",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 08:43",
+        "checked_at": "2026-12-19 00:53",
+        "change": {
+          "kind": "up",
+          "delta": 5
+        }
+      },
+      {
+        "rank": 62,
+        "song_title": "Pretty Girl",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "down",
           "delta": 3
         }
       },
       {
-        "rank": 33,
+        "rank": 67,
         "song_title": "Deja Vu",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 08:43",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "down",
-          "delta": 6
+          "delta": 34
         }
       },
       {
-        "rank": 59,
-        "song_title": "Pretty Girl",
-        "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 08:43",
-        "change": {
-          "kind": "up",
-          "delta": 2
-        }
-      },
-      {
-        "rank": 73,
+        "rank": 84,
         "song_title": "Pinball",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 08:43",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "down",
-          "delta": 6
+          "delta": 11
         }
       },
       {
-        "rank": 99,
+        "rank": 95,
         "song_title": "Runaway",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-18 08:43",
+        "checked_at": "2026-12-19 00:53",
         "change": {
-          "kind": "down",
-          "delta": 7
+          "kind": "up",
+          "delta": 4
         }
       }
     ],
@@ -437715,7 +438006,7 @@ const SITE_DATA = {
         "rank": 8,
         "song_title": "With",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "same"
         }
@@ -437724,7 +438015,7 @@ const SITE_DATA = {
         "rank": 10,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "same"
         }
@@ -437733,7 +438024,7 @@ const SITE_DATA = {
         "rank": 13,
         "song_title": "Inside Out",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "same"
         }
@@ -437742,7 +438033,7 @@ const SITE_DATA = {
         "rank": 25,
         "song_title": "Deja Vu",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "same"
         }
@@ -437751,7 +438042,7 @@ const SITE_DATA = {
         "rank": 33,
         "song_title": "Pretty Girl",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "same"
         }
@@ -437760,7 +438051,7 @@ const SITE_DATA = {
         "rank": 83,
         "song_title": "Runaway",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "same"
         }
@@ -437769,7 +438060,7 @@ const SITE_DATA = {
         "rank": 92,
         "song_title": "Pinball",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "same"
         }
@@ -437782,7 +438073,7 @@ const SITE_DATA = {
         "rank": 9,
         "song_title": "Inside Out",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "same"
         }
@@ -437791,27 +438082,29 @@ const SITE_DATA = {
         "rank": 10,
         "song_title": "With",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "same"
         }
       },
       {
-        "rank": 147,
+        "rank": 152,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
-          "kind": "same"
+          "kind": "down",
+          "delta": 5
         }
       },
       {
-        "rank": 193,
+        "rank": 186,
         "song_title": "Deja Vu",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
-          "kind": "same"
+          "kind": "up",
+          "delta": 7
         }
       }
     ],
@@ -437832,7 +438125,7 @@ const SITE_DATA = {
         "rank": 5,
         "song_title": "With",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "same"
         }
@@ -437841,7 +438134,7 @@ const SITE_DATA = {
         "rank": 10,
         "song_title": "Inside Out",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "same"
         }
@@ -437850,7 +438143,7 @@ const SITE_DATA = {
         "rank": 11,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "same"
         }
@@ -437859,7 +438152,7 @@ const SITE_DATA = {
         "rank": 16,
         "song_title": "Pretty Girl",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "same"
         }
@@ -437872,47 +438165,48 @@ const SITE_DATA = {
         "rank": 7,
         "song_title": "With",
         "artist_text": "리센느",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
-          "kind": "up",
-          "delta": 1
+          "kind": "same"
         }
       },
       {
         "rank": 14,
         "song_title": "백화요란 (Inside Out)",
         "artist_text": "리센느",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
+        "change": {
+          "kind": "same"
+        }
+      },
+      {
+        "rank": 15,
+        "song_title": "LOVE ATTACK",
+        "artist_text": "리센느",
+        "checked_at": "2026-12-19 00:53",
+        "change": {
+          "kind": "up",
+          "delta": 1
+        }
+      },
+      {
+        "rank": 46,
+        "song_title": "Deja Vu",
+        "artist_text": "리센느",
+        "checked_at": "2026-12-19 00:53",
         "change": {
           "kind": "down",
           "delta": 1
         }
       },
       {
-        "rank": 16,
-        "song_title": "LOVE ATTACK",
-        "artist_text": "리센느",
-        "checked_at": "2026-12-18 18:13",
-        "change": {
-          "kind": "same"
-        }
-      },
-      {
-        "rank": 45,
-        "song_title": "Deja Vu",
-        "artist_text": "리센느",
-        "checked_at": "2026-12-18 18:13",
-        "change": {
-          "kind": "same"
-        }
-      },
-      {
-        "rank": 100,
+        "rank": 99,
         "song_title": "Pinball",
         "artist_text": "리센느",
-        "checked_at": "2026-12-18 18:13",
+        "checked_at": "2026-12-19 00:53",
         "change": {
-          "kind": "same"
+          "kind": "up",
+          "delta": 1
         }
       }
     ],
@@ -440518,42 +440812,42 @@ const SITE_DATA = {
       "type": "데뷔",
       "name": "데뷔 3주년",
       "date": "2027-03-26",
-      "d_day": 98
+      "d_day": 97
     },
     {
       "type": "생일",
       "name": "원이 생일",
       "member": "원이",
       "date": "2027-05-25",
-      "d_day": 158
+      "d_day": 157
     },
     {
       "type": "생일",
       "name": "미나미 생일",
       "member": "미나미",
       "date": "2027-11-29",
-      "d_day": 346
+      "d_day": 345
     },
     {
       "type": "생일",
       "name": "리브 생일",
       "member": "리브",
       "date": "2027-10-11",
-      "d_day": 297
+      "d_day": 296
     },
     {
       "type": "생일",
       "name": "메이 생일",
       "member": "메이",
       "date": "2027-08-19",
-      "d_day": 244
+      "d_day": 243
     },
     {
       "type": "생일",
       "name": "제나 생일",
       "member": "제나",
       "date": "2027-11-27",
-      "d_day": 344
+      "d_day": 343
     }
   ],
   "trophies": [
