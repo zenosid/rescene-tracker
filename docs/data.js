@@ -1,5 +1,5 @@
 const SITE_DATA = {
-  "generated_at": "2026-12-19 05:13",
+  "generated_at": "2026-12-19 06:41",
   "operator_contact": "네이버 카페 '리시안셔스' '첸드' 쪽지",
   "refresh_interval_minutes": 30,
   "archive": [
@@ -438427,9 +438427,25 @@ const SITE_DATA = {
         "mention_count": 1
       },
       {
+        "date": "2026-12-26",
+        "type": "공연",
+        "title": "40주년 2026 KBS 연예대상 축하 공연 (12:20 PM)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
         "date": "2026-12-29",
         "type": "기타",
-        "title": "2026 MBC 방송연예대상 (11:50 AM)",
+        "title": "2026 MBC 방송연예대상 MC&시상자 (11:50 AM)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2026-12-30",
+        "type": "방송",
+        "title": "KBS2 <2026 뮤직뱅크 글로벌 페스티벌 in JAPAN> (11:30 AM)",
         "note": "출처: Mnet Plus 공식 스케줄",
         "is_estimated": false,
         "mention_count": 1
@@ -438438,6 +438454,22 @@ const SITE_DATA = {
         "date": "2026-12-31",
         "type": "기타",
         "title": "2026 MBC 가요대제전 (All Day)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2027-01-10",
+        "type": "기타",
+        "title": "제41회 골든디스크 어워즈 (11:00 AM)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2027-01-16",
+        "type": "기타",
+        "title": "제3회 디 어워즈 (D AWARDS 2027) (All Day)",
         "note": "출처: Mnet Plus 공식 스케줄",
         "is_estimated": false,
         "mention_count": 1
@@ -438493,6 +438525,22 @@ const SITE_DATA = {
     ],
     "past": [
       {
+        "date": "2026-12-18",
+        "type": "기타",
+        "title": "ENA  <카드 한 장에 우정이 흔들리는 줄은 몰랐습니다만? (카우몰) (11:30 AM)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2026-12-14",
+        "type": "방송",
+        "title": "Mnet <MY FIRST MAMA> (09:00 AM)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
         "date": "2026-12-13",
         "type": "공연",
         "title": "2026 뮤직뱅크 글로벌 페스티벌 in JAPAN (All Day)",
@@ -438542,8 +438590,8 @@ const SITE_DATA = {
       },
       {
         "date": "2026-12-01",
-        "type": "기타",
-        "title": "와키윌리 팝업스토어 (All Day)",
+        "type": "행사",
+        "title": "와키윌리 X 원이 팝업 - 윈터 홈파티 (All Day)",
         "note": "출처: Mnet Plus 공식 스케줄",
         "is_estimated": false,
         "mention_count": 1
