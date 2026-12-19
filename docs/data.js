@@ -1,5 +1,5 @@
 const SITE_DATA = {
-  "generated_at": "2026-12-19 23:48",
+  "generated_at": "2026-12-20 01:40",
   "operator_contact": "네이버 카페 '리시안셔스' '첸드' 쪽지",
   "refresh_interval_minutes": 30,
   "archive": [
@@ -440185,22 +440185,6 @@ const SITE_DATA = {
   "schedule": {
     "upcoming": [
       {
-        "date": "2026-12-19",
-        "type": "팬사인회",
-        "title": "[PULSE] 대면/영상통화 팬사인회 by MYSTAR GOODS (06:00 AM)",
-        "note": "출처: Mnet Plus 공식 스케줄",
-        "is_estimated": false,
-        "mention_count": 1
-      },
-      {
-        "date": "2026-12-19",
-        "type": "방송",
-        "title": "MBC <놀면 뭐하니? '95 서울가요제> (09:30 AM)",
-        "note": "출처: Mnet Plus 공식 스케줄",
-        "is_estimated": false,
-        "mention_count": 1
-      },
-      {
         "date": "2026-12-24",
         "type": "기타",
         "title": "2026 SBS 가요대전 30th (All Day)",
@@ -440306,6 +440290,22 @@ const SITE_DATA = {
       }
     ],
     "past": [
+      {
+        "date": "2026-12-19",
+        "type": "팬사인회",
+        "title": "[PULSE] 대면/영상통화 팬사인회 by MYSTAR GOODS (06:00 AM)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2026-12-19",
+        "type": "방송",
+        "title": "MBC <놀면 뭐하니? '95 서울가요제> (09:30 AM)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
       {
         "date": "2026-12-18",
         "type": "기타",
@@ -442816,42 +442816,42 @@ const SITE_DATA = {
       "type": "데뷔",
       "name": "데뷔 3주년",
       "date": "2027-03-26",
-      "d_day": 97
+      "d_day": 96
     },
     {
       "type": "생일",
       "name": "원이 생일",
       "member": "원이",
       "date": "2027-05-25",
-      "d_day": 157
+      "d_day": 156
     },
     {
       "type": "생일",
       "name": "미나미 생일",
       "member": "미나미",
       "date": "2027-11-29",
-      "d_day": 345
+      "d_day": 344
     },
     {
       "type": "생일",
       "name": "리브 생일",
       "member": "리브",
       "date": "2027-10-11",
-      "d_day": 296
+      "d_day": 295
     },
     {
       "type": "생일",
       "name": "메이 생일",
       "member": "메이",
       "date": "2027-08-19",
-      "d_day": 243
+      "d_day": 242
     },
     {
       "type": "생일",
       "name": "제나 생일",
       "member": "제나",
       "date": "2027-11-27",
-      "d_day": 343
+      "d_day": 342
     }
   ],
   "trophies": [
