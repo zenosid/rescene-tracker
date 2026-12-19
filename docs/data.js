@@ -1,5 +1,5 @@
 const SITE_DATA = {
-  "generated_at": "2026-12-19 13:19",
+  "generated_at": "2026-12-19 17:49",
   "operator_contact": "네이버 카페 '리시안셔스' '첸드' 쪽지",
   "refresh_interval_minutes": 30,
   "archive": [
@@ -7,6 +7,842 @@ const SITE_DATA = {
       "date": "2026-12-19",
       "date_display": "2026년 12월 19일",
       "items": [
+        {
+          "title": "하루에 고작 1시간 잤다고?.. 리센느 원이·미나미, 팬들이 걱정하는 ....",
+          "link": "https://blog.naver.com/healmag/224522859483",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · noodles",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "원이",
+            "미나미"
+          ]
+        },
+        {
+          "title": "리센느 원이, 감기·발열로 병원행…의료진 “충분한 휴식 필요” ....",
+          "link": "https://blog.naver.com/rlxo_2001/224522866453",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 날아라설까치1",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이 감기·발열로 팬싸 불참 공식입장, 60만 장 대세 행보 속....",
+          "link": "https://blog.naver.com/daily3min/224522873790",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 3분 이슈!",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 결국 스케줄 불참했다…감기·발열에 연말 무대 앞두....",
+          "link": "https://blog.naver.com/zeroq8181/224522900254",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 세상 모든 이슈",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이 팬사인회 불참, 감기·발열 소견에 4인만 선 19일 사인회",
+          "link": "https://blog.naver.com/susu___su/224522900814",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 수수의 연예 스포츠 노트",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 거제시 명예시민 됐다, 연예인 최초로 받은 제70호 명예시민....",
+          "link": "https://blog.naver.com/bcj6825/224521566472",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 어려운연애",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이 팬사인회 불참 이유, 건강 상태와 향후 활동 일정은?",
+          "link": "https://blog.naver.com/qps945/224522915344",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 오늘의 소식",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "성수 핫플 총출동! 리센느 X 디아더스테이지(DIAS) 향수 팝업스토어 ....",
+          "link": "https://blog.naver.com/under_01-/224522918364",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 雨緣",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "크리스마스 이브 본방사수 필수! 리센느(RESCENE) '2026 SBS 가요대전 30th....",
+          "link": "https://blog.naver.com/under_01-/224522919976",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 雨緣",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 리브 챌린지 속 하늘색 니트 집업 어디 거야?",
+          "link": "https://blog.naver.com/bom_care_/224522924134",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · RUBY PICK",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "리브"
+          ]
+        },
+        {
+          "title": "리센느 미나미 프로필 나이 국적 결혼 남편 자녀 이혼 남친 | 놀면뭐....",
+          "link": "https://blog.naver.com/ilovekangstar/224522930705",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 뉴스스타⭐️",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "리센느 원이 건강 문제로 팬사인회 불참, 그 뒤에 있는 팬덤 경제 \"....",
+          "link": "https://blog.naver.com/kongsstudy/224522955553",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 30대에 시작하는 경제공부",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "카우몰 1회 오너 야단법석 달리기 우승…에스쿱스·원이·허성태 보....",
+          "link": "https://blog.naver.com/kyungsun8814/224522957305",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 이갱의 끄적임",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "\"울컥할 정도로 소화했다\" 유재석 감동시킨 리센느 미나미!! 홀로 오....",
+          "link": "https://blog.naver.com/gydls008/224522960382",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 연예 인사이드",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "다섯 명 다 숏패딩인데 하나도 안 겹침.. 리센느 겨울 코디는 밑단 ....",
+          "link": "https://blog.naver.com/odukoppa/224522421647",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 올아카이브",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 미나미 프로필 | 나이 국적 과사 데뷔초 갸루 근황 놀면뭐하....",
+          "link": "https://blog.naver.com/alllck/224522469835",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 오늘예능",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "2027 RESCENE CONCERT IN SEOUL<NOTES : BLOOMING>",
+          "link": "https://cafe.naver.com/joonggonara/1139796286",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 중고나라",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "RESCENE(리센느) 소속 멤버 원이의 건강 상태 및 스케줄 관련 안내",
+          "link": "https://cafe.naver.com/ddubcafe/135682",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 뚜엔밥",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "지지 2027 RESCENE CONCER 리센느 콘서트 2월19일~21일",
+          "link": "https://cafe.naver.com/joonggonara/1139799368",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 중고나라",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 2nd Dearest 앨범 당시 이스터에그 (노래 커버 듣기)",
+          "link": "https://cafe.naver.com/prodream9/60869",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 공식 팬카페 '리마인(REMINE)'",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 성수 향수 팝업스토어 방문후기",
+          "link": "https://cafe.naver.com/prodream9/60873",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 공식 팬카페 '리마인(REMINE)'",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "RESCENE 리센느 (원이+리브+미나미+메이+제나) 를 응원합니다",
+          "link": "https://cafe.naver.com/re5cene/160651",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "원이",
+            "리브",
+            "미나미",
+            "메이",
+            "제나"
+          ]
+        },
+        {
+          "title": "2027년 리센느 콘서트 티켓 양도합니다",
+          "link": "https://cafe.naver.com/ifreebell/82234",
+          "source_type": "community",
+          "source_name": "네이버 카페 · [중고나라]",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "디아스 팝업 엽서 교환(원이or메이 ->제나)",
+          "link": "https://cafe.naver.com/re5cene/160708",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "17:48",
+          "category": "기타",
+          "members": [
+            "원이",
+            "메이",
+            "제나"
+          ]
+        },
+        {
+          "title": "리센느 원이, 건강 적신호 '스케줄 불참' 결정⋯\"충분한 휴식이 필요\" - 이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mSUdhTnMxQUYzWGNzU2VXM0hTbGlNdWx6OGFlcTlPbjZ3SG5USF8wem92Y1JKN0hlcXQ1SUJGTE5zaVZ4YmlTMWstN2RKdmlDWTFEZA?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "17:29",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "미나미, 발라드 요정 된다…유재석 \"울컥할 정도\" - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VdUhDdHJjdDBtck1FMmFucGo2bXIyT3otdVc0aWszSFBiV203SnpGZWc2TVhUZkJPYUZyaUsyRVJLOFF1QUt3U3hsdnJoT3gzcl9MM00wNkl6dUZlRm11T9IBeEFVX3lxTFBVdi1UQTJhSTN4aEIwektKdmVkdFFNMmZDVjJoMlBDeUo0d1lVWjJiYlRwSklfUEh1Y25YSGpkRzRKWjk3emRNczNKQTJkVzRfd3VqcFdHT1Ftb2tDNTBraDkyTkJjZ09yaXJ1WXNjSVdfem0teHJ4SQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "17:24",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "\"하루 1시간 잔다\"더니…리센느, 미나미 이어 원이도 건강 이상으로 일정 불참 [공식] - 마이데일리",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMMUZha1ZkN3h3WXB1d0JlVHdBdEVOMUZLaWtxUTJCdW5KTUUwZDRJZnBjQjJRUGJORWx2b3lwdm4tZVB0b2p1ZUxOZTltTDh0anlDMHIxbTh2UEZ0eTUzaWU5ekxsdw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "17:19",
+          "category": "기타",
+          "members": [
+            "원이",
+            "미나미"
+          ]
+        },
+        {
+          "title": "\"하루 1시간 잔다\"더니…리센느, 미나미 이어 원이도 건강 이상으로 일...",
+          "link": "https://www.mydaily.co.kr/page/view/2026121916565726172",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "17:19",
+          "category": "기타",
+          "members": [
+            "원이",
+            "미나미"
+          ]
+        },
+        {
+          "title": "리센느 미나미, ‘발라드 요정’ 변신 무대...유재석 \"울컥할 정도로 소...",
+          "link": "https://www.tvreport.co.kr/broadcast/article/1099893/",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "16:53",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "리센느 원이, 건강 이상으로 팬사인회 불참…\"휴식 필요\"",
+          "link": "https://www.mt.co.kr/entertainment/2026/12/19/2026121916203979466",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "16:45",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 감기-발열에 스케줄 불참…미나미 “매일 1시간 잔다”",
+          "link": "https://www.donga.com/news/Culture/article/all/20261219/135230284/2",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "16:42",
+          "category": "기타",
+          "members": [
+            "원이",
+            "미나미"
+          ]
+        },
+        {
+          "title": "리센느 원이 감기·발열로 팬사인회 불참 - 제주교통복지신문",
+          "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9fSXRDcHJKcTVKcWF6Y0N2TWM4ZkhQY1hjVlExM3dOaHZlQklPTE1wLXNORk5jRDFoNUhBZ3k5aTRpODN2bk54d3A5OWNlQXV6dFZsNHE2SjNkczEzRVA4?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "16:16",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "미나미,리센느 없이 나홀로 발라드 요정 변신에 유재석 “울컥” 감동(...",
+          "link": "https://www.newsen.com/news_view.php?uid=202612191536321210",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "16:04",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "'놀뭐' 리센느 미나미, '발라드 요정'→멜로망스 김민석, '발라드계 춤짱...",
+          "link": "https://www.slist.kr/news/articleView.html?idxno=791039",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "15:26",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "‘놀뭐’ 리센느 미나미, ‘발라드 요정’→멜로망스 김민석, ‘발라드계 춤짱’ 출격 - 싱글리스트",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fblg1aTlmX3VCeUxCVThBZHAtMTBvcDlUcjB4WTltOTdlYzRMd1FqY1lpYmlvb0ZVQUthOHdHUFE4UVNQc0FyZnNKelhodnBlRDRQSW9tNUJZTkdkVzJvMUhkRHJFUQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "15:24",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "리센느 원이, 건강 적신호...팬사인회도 불참 - 국제뉴스",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9jdU05c1gzbERYTWdxRjNxenNTQ0VfVW5TS04yQVBWSnA5dGZnWERnYVBMUXZ3QV9vYjZneDdvNHc2akJYVUkyZkl4ZU1TVXNtbll0OHlRZjRIVUltUjBzT1JSWWVJWldCeGx3Wm5B?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "15:11",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "미나미, ‘날 위한 이별’ 발라드 열창에 유재석 “울컥할 정도”",
+          "link": "https://www.sportsworldi.com/newsView/20261219505216",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "15:10",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "리센느 원이 건강 문제로 팬사인회 불참…“갑작스러운 소식, 감기·발열로 휴식 필요” - 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlelA0dlNwYzdtNkZCdjZhXzNYVnZxNXRfNTdBOV9jcmNqaHozUUdGRkFxSHVPbzNCRWFEb0lfbS1iNHRaV3JjeWFHRHRjT0ptQ3cxeW93?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "15:04",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "‘리센느 향수’ 성수동 홀리다! 리센느의 ‘디 아더 스테이지 x 리센스...",
+          "link": "http://www.fashionn.com/board/read_new.php?table=1006&number=63555",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "15:04",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이 건강 문제로 팬사인회 불참…“갑작스러운 소식, 감기·발열...",
+          "link": "https://biz.heraldcorp.com/article/10974742?ref=naver",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "15:04",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 미나미, 단독으로 유재석 만났다…MBC 예능 솔로 음원 발매→수...",
+          "link": "https://www.tenasia.co.kr/article/2026121900084",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "15:00",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "리센느 원이, 건강 이상으로 팬사인회 불참 \"감기·발열 증세...충분한 ...",
+          "link": "https://www.tvreport.co.kr/breaking/article/1099871/",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "14:57",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이 감기·발열로 건강 이상…19일 팬사인회 불참·더뮤즈엔터...",
+          "link": "https://www.jemin.com/news/articleView.html?idxno=853240",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "14:52",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이 감기·발열로 건강 이상…19일 팬사인회 불참·더뮤즈엔터테인먼트 \"휴식 권고\" - 제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoSGF3SDI5TUVZSnVwT3N6WG1hN3dKalJ4RWdhRTlhZWc2bkprbWw0YU1DWHZwU3RsZGwzN1BHRWwwYzc0SkF3UDJOdjJwTzJDUjBtajZPNzM3WnR1MjFsUlBjZThCeHc?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "14:51",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 건강 이상으로 팬사인회 불참 - 뉴시스",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93VUFKa1YwelVQeGhHVjVzQWptZE1TQ01GX0hJOUR3LXVKd19OZnlabGVsdnBwQ1FCblN3b3FtYWVYWTdrTkpmXzRHWDlheTRsZmZ3TmRIT25aRmNTNEtyONIBeEFVX3lxTE45aWpwVFJhR0t6YTZyRTIxYlNqZDhoTVhhVkxvMi05Q3JQZkxDYnZTR2RnbzFSNmJjWE9fSzVjdDZtZVQ3S0ZCMHk1em80cW5IOEZaeUNESlZhbVZoTzJROGpmTUdRUWxZMjVIclBSVnhzdl8wbmxjVw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "14:45",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 팬사인회 불참 \"감기 및 발열 증세…휴식 필요 소견 받아\" - 뉴스1",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE01bmw4ZHhiMlZMUURJWTFpNUtobVFfcGFGZXhxcWctQ21Zb2NoZ3hkLWo4RTNodWF6b0R0VDZiOE5RRWxScFAyam1rZDFJUHZ1cHlVbEVIWQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "14:38",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 김지원 보고있나 \"난 예쁘게 태어난 건데\" 홀릭 (‘카우몰’) - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaU0zQmVSZnRPQ2tPTi1ITjRQdE5HaFFKQkMxOUdGLXEybzJGbmdnZWJHVjRRUFV6eXZBNllfeHkwZldBb0lIOHViRDRRS09DRVdEcEpuN3BRNHc0WnNIWFJya2tGNVU2WGowck42M0NLd1Z3MmxQRHFjWmhnYXdZaUxUZWQzcmVOT0xPaTFaQQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "14:37",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 돌연 일정 중단…“예정된 팬사인회 불참” 무슨 일 - 서울신문",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZVM4VG5hdkpOcXBzTmNKRmw1SmhESy1vUVdVYUVyeXFwaTFibXhlLWdPajE1eW9zdkNkM1NUUUNHN21sQTRPTWp2OHlzZUVOOGtzbVZ2WS1iY3NiQVhIbi1yT1BJVFpYSjcydVp3dGh2R2pyNVVGakFDLWYzTnFSTDR6REpPdw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "14:20",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 감기·발열 증세로 팬사인회 불참..“충분한 휴식 필요”",
+          "link": "http://www.breaknews.com/1261907",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "14:20",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 감기·발열 증로 팬사인회 불참..“충분한 휴식 필요” - 브레이크뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9Kd1FaaFotb08zWDBxNDVFRG5yU0J4SFdYYVRvajljOFdHV2UxM2cyRGFPU0ZZM1FwZnFSSGF6SmQwdw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "14:18",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 12월 19일 팬사인회 불참…감기·발열 증세로 휴식 권고 - 스타데일리뉴스",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9sMmhwWjJhTnlSY3FGQnVLQ0RoVVg2c0F3X2dtOEYwWVdnUWZSai1KbUIyWlJMN0RIdXFxeFJ2cVprSDkzT0MxWnNyUU1GSnFkNFZITVVpLWsyNEhlYXpJcjJTelFoRTlmUGxfOEYyLTZRX2Fm?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "14:15",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 미나미 발라드에 유재석 “울컥할 정도”..‘놀면 뭐하니?’ 가...",
+          "link": "http://www.breaknews.com/1261902",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "14:12",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "“감기 및 발열 증세” 리센느 원이, 건강 적신호…오늘(19일) 팬사인회 불참 - 뉴스엔",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1kSDd4N2JSY0JLbFlfdmpxRU54bDJLdWl3VTZLZDBRQnFhdUVPQ2MxWnNET2llYjVvLVNoVXB2emowS2F6a05Ma3U1bWJqYnM4dWV6Ri1qaTNRdDV4VXJ5SURtMkdSM0Jweld2TWFLRzRudzliTDByWFE4WQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "14:11",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "“감기 및 발열 증세” 리센느 원이, 건강 적신호…오늘(19일) 팬사인회...",
+          "link": "https://www.newsen.com/news_view.php?uid=202612191402232310",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "14:11",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, '발열 증세'로 팬사인회 불참 [전문]",
+          "link": "http://www.tvdaily.co.kr/read.php3?aid=17976567051814063010",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "14:07",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 미나미 발라드에 유재석 “울컥할 정도”..‘놀면 뭐하니?’ 가요제 2부 - 브레이크뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5RN3RiWXl1Q2d5ZGJQTlR3a2hOY1JJeG9LX2ExdnlvcU1oRkk1cEd3OTRfN2x6OVB2TkxSZFdTM2MwRVFwSzBV?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "14:06",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "리센느 원이, 건강 이상으로 팬사인회 불참…“충분한 휴식 필요” [공...",
+          "link": "https://www.mk.co.kr/article/12238355",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "14:05",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 건강 이상으로 팬사인회 불참…“충분한 휴식 필요” [공식] - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmSFJTTzhPbzAyXzh1X0ItaEFRejdyN2VzOFVuT2h1QVB2T253ZF9OS25nX2loZWd1U0NINExsbEtvX19xbFhhOVRTYVdVdVN2dUdn?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "14:04",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "'역주행 아이돌' 리센느 원이, 감기·발열 증세로 팬사인회 불참 - 이데일리",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPM1FxdEFTOXpxc3RtOHcxLUpQZmxlOEpBR2prdUJSd2YyeU93Y1FIMjdnZG8yTDgzTnVsVGYtdWlzWGVUakVFaXJwNGxxdV9HVUhKLW5MZ0NzUlBLczlqZjNxdnJ6MzlCOVF2eG5tbDg5NUE5SUt0V0xNZUR5UzdJRw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "13:51",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 건강 이상으로 일정 중단… 연말 무대 참여 여부는? - 한국일보",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9GSHhBRXk1dFVQQXVqNm9lYzV5VFRGd1JKcHVzcnZyMEZ3WERkX2x1cnB0Y3N6R3V3V1g0QV91dG5hdmpHQTA3VDNtdzQzU3NydFZMQjg0T3AtUXpyR3BTRDBPYm40VmxsZUlXaHhma0Z6M1HSAXNBVV95cUxPRkh4QUV5NXRVUEF1ajZvZWM1eVRURndSSnB1c3J2cjBGd1hEZF9sdXJwdGNzekd1d1dYNEFfdXRuYXZqR0EwN1QzbXc0M1NzcnRWTEI4NE9wLVF6ckdwU0QwT2JuNFZsbGVJV2h4ZmtGejNR?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "13:47",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "60만 장·4관왕 ‘최고의 해’…리센느 원이, 연말 대목 앞두고 잠시 멈...",
+          "link": "https://www.mk.co.kr/article/12238350",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "13:47",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 감기·발열 증세로 오늘 팬사인회 불참…“충분한 휴식 필...",
+          "link": "https://www.dailian.co.kr/news/view/1729416/?sc=Naver",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "13:42",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 감기·발열 증세로 오늘 팬사인회 불참…“충분한 휴식 필요” - 데일리안",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPUVhaRGRaZGxyZER5TkNEd2xUb3hLUlRsS1hib3BjRHRQdnhyc1hQTjlldHZmRU8yaml1R25oaHZJNHF1UGtWYklMbmJ4blVjbnp1RXpKX1VWekxraEJJXzl2SWVHcklWczlnc2steG43Y24zNHBhOENfaUFoZTJYSkpDNDNPeDd4NkVRaEd1UGlNbUthdk8wck91a3JvbEVoTXlRM3cyRnZyVGU3Qms0Q3FobEJQNUZyLTNtRXJyU3NJcEhJZHVuZ1JUMmRQSkxaaTE5QVNQMVpIY1o5S1hGVlZaazRncjM2bm1VUFAyLTlpMzZiLUhNY1FEcWlNcG5FTm5rRE4xMXFiQ01RczdrV2M5VElYQ012?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "13:41",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "[공식] 리센느 원이, 건강 이상으로 스케줄 불참 \"감기·발열 증세\" - 스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5oUHItOUFaSXg2N3QyVVJ1MFg2T2NqVlVKVzJDRTczN096Njg3WHBEZjRfV1RXMVVkenlDMm9UMmxkYmE3V1FIVVRVbWsxY25pT0FvejNvWktDWWRaaVA0ZWdIRGcycFBrVVhSczlvQjlfZ0U?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "13:37",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 활동 무리했나…\"감기·발열 증세, 팬사인회 불참\" - 스포츠월드",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fVGpDeFBXUFR2YnJySGdoRGlZYUxwQXZfSXIwY19zWmo0QnlfYmJycUhEdWd6UTVjc25wNTZvS0Q4eUZmRkRNY2R2YjlpUFAta0Fsa2xLOWV0R05ub1RXUHpR?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "13:25",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "[공식] ‘하루 1시간 수면’ 미나미 이어 원이까지…리센느, 잇따른 건강 이상에 우려 - 스포츠서울",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4SnljWHRJZGJFZ1hsSDViN2dWM29BOVVHS3pISW00Qmx4OE9NVzZTWDFDS1JUOVdZWjFQdTQ3WVYtdUptVXR0UHV0SGVfNVBoWlp2ak5HM3Q?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "13:19",
+          "category": "기타",
+          "members": [
+            "원이",
+            "미나미"
+          ]
+        },
+        {
+          "title": "리센느 원이, 건강 이상으로 오늘(19일) 스케줄 불참 \"감기·발열 증세\" [공식] - 스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM0VzQTl6MmpIWU03MXRYeG14OG9Ja004QmJ2Y2h2RU9kc1N3bTZacEhWX01idlBCeXJHd2dUTlQwSDEzdXlWaVAxRVV2UzlYeks5TFlLbWMzWDNHT2lCNnVqQkpkem1JQzl0VnQwSHlGaXZGMXBlZy1jMXdMZW5mMnNNUDA?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "13:11",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 감기·발열로 팬사인회 불참… 소속사 \"충분한 휴식 필요\" - MHN스포츠",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5jckRhMzJqVVJCeXdZSThWUWliS2NsSkNoellibnRCLWgweVNqMzdHamlMVzducnZ4bVYzTFVlQ0s5cDkyNExabjF6SlpGZWlfZnBnZVloV2N1QkhVRFRkSTBDQQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "13:07",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "[공식] 리센느 원이, 건강 이상으로 오늘(19일) 스케줄 불참…\"의료진 휴...",
+          "link": "https://www.xportsnews.com/article/2230385",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "13:07",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "[공식] 리센느 원이, 건강 이상으로 오늘(19일) 스케줄 불참…\"의료진 휴식 권고\" (전문) - 엑스포츠뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHcnhmdTZ6SkU2Yl9zVEliV0VuQ2ZJcHE5U1I2NXRfcE9fQ2FHSThsQTRhTlEyakVhQWQ3bXloQzVNdWR3ZS1MZkowaDQ1NlFfUVNmNg?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "13:06",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 아슬아슬 했는데…결국 건강 빨간불 “충분한 휴식 필요”...",
+          "link": "https://www.heraldmuse.com/article/10974695?ref=naver",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "13:03",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "[공식] 리센느 원이, 건강 이상… “활동 일시 중단” - 스포츠동아",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE15N0hsMGcweU51NzN2dTNXZXhWeVQwOExYczR4QzE1Z1Mzb1lJNnc5TWo5VmhSSnlMTFJST0w5d3psZW5NRVhrYklJNlJmQUg4bjRoSTJZaWlYSmd0VndtbTVyY3hQeXV6eUl6UGJ3?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "12:55",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 오늘(19일) 팬사인회 불참 “감기·발열 증세” [전문] - 일간스포츠",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94bFFPZ2FaLXVYOEpiR0NxaU52dnBpSjh1VE1CTmRoNVhza09VSjY2a2x3amRIblFPUjl2QnJGSlRMNnZkSVZ0bTFfYXB2eHJ5bVdFREdFbUM2YVk?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "12:37",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "'리센느' 원이, 스케줄 불참…\"감기 및 발열 증세로 휴식\" - 디스패치",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE11Y3paeVZZX1NCeHZncGh6RWQtbk4xTl83b05CTnk4UWVFQlA0WVJ0Rmlkd3ppamYydFdQS2NCdF94UEdDSzZFWnd3?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "12:33",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "[공식]리센느 원이, 무리했나..건강 이상으로 스케줄 불참 \"충분한 휴식 필요\"(전문) - OSEN",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ta2ZFSDFaSUI4RWlOQjlRU0Nib1VYeEJjZkpMVDFxa3NHZDFCQnJwZHhWUDVFRG9xRkRLdjlKRlpFS0p6VXVubHdXaGRzSDNscTRYNw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "12:13",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
         {
           "title": "리센느 향수 팝업 성수동 11일간, 4가지 무드 키트 | 가기 전에 볼 것",
           "link": "https://blog.naver.com/checkit_today/224522512786",
@@ -68180,6 +69016,17 @@ const SITE_DATA = {
         {
           "title": "리센느 \"좋은 부담감 안고 컴백⋯반짝 화제성 아닌 오래 사랑 받길\" - 조이뉴스24",
           "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9aX3puR0xORGNXdk9VeVdNV2lrbDA3Q1REV3RRczJaSTlVaHRBSkxyS21GaUIyX19BdktsMFE0cFEza2w1ckJaNVpRRFM4Q0k?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - RESCENE",
+          "time": "17:00",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "[4K] 리센느, '국민 걸그룹' 성공 \"성장하는 모습 예쁘게 봐 주세요\" [영상] - 스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBFQ21NMG5lVjlFYTVhWUo1TUdMSVRFT2JwS0h5bXVuY19ueEZxd3g4SlVEYWdlSVdUa3dHQXNMdEgwVXlKXzd0SmhjR25KVFJtemtCVFB1OVdReXRwVTY3Q1lxbTFfMWJHMXppZlRySENxdDA?oc=5",
           "source_type": "news",
           "source_name": "구글 뉴스 - RESCENE",
           "time": "17:00",
@@ -438539,7 +439386,7 @@ const SITE_DATA = {
         "rank": 8,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
           "kind": "same"
         }
@@ -438548,39 +439395,39 @@ const SITE_DATA = {
         "rank": 9,
         "song_title": "With",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
-          "kind": "up",
-          "delta": 1
+          "kind": "same"
         }
       },
       {
-        "rank": 21,
-        "song_title": "Deja Vu",
+        "rank": 20,
+        "song_title": "Pretty Girl",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
           "kind": "up",
-          "delta": 25
+          "delta": 2
         }
       },
       {
         "rank": 22,
-        "song_title": "Pretty Girl",
+        "song_title": "Deja Vu",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
-          "kind": "up",
-          "delta": 25
+          "kind": "down",
+          "delta": 1
         }
       },
       {
-        "rank": 40,
+        "rank": 38,
         "song_title": "백화요란 (Inside Out)",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
-          "kind": "new"
+          "kind": "up",
+          "delta": 2
         }
       }
     ],
@@ -438660,7 +439507,7 @@ const SITE_DATA = {
         "rank": 6,
         "song_title": "With",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
           "kind": "same"
         }
@@ -438669,7 +439516,7 @@ const SITE_DATA = {
         "rank": 10,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
           "kind": "same"
         }
@@ -438678,7 +439525,7 @@ const SITE_DATA = {
         "rank": 12,
         "song_title": "Inside Out",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
           "kind": "same"
         }
@@ -438687,7 +439534,7 @@ const SITE_DATA = {
         "rank": 25,
         "song_title": "Deja Vu",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
           "kind": "same"
         }
@@ -438696,7 +439543,7 @@ const SITE_DATA = {
         "rank": 35,
         "song_title": "Pretty Girl",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
           "kind": "same"
         }
@@ -438705,7 +439552,7 @@ const SITE_DATA = {
         "rank": 83,
         "song_title": "Runaway",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
           "kind": "same"
         }
@@ -438714,7 +439561,7 @@ const SITE_DATA = {
         "rank": 106,
         "song_title": "Pinball",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
           "kind": "same"
         }
@@ -438724,39 +439571,43 @@ const SITE_DATA = {
     "spotify_jp": [],
     "shazam_kr": [
       {
-        "rank": 9,
+        "rank": 10,
         "song_title": "Inside Out",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
-          "kind": "same"
+          "kind": "down",
+          "delta": 1
         }
       },
       {
-        "rank": 10,
+        "rank": 11,
         "song_title": "With",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
-          "kind": "same"
+          "kind": "down",
+          "delta": 1
         }
       },
       {
-        "rank": 152,
+        "rank": 135,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
-          "kind": "same"
+          "kind": "up",
+          "delta": 17
         }
       },
       {
-        "rank": 186,
+        "rank": 166,
         "song_title": "Deja Vu",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
-          "kind": "same"
+          "kind": "up",
+          "delta": 20
         }
       }
     ],
@@ -438777,7 +439628,7 @@ const SITE_DATA = {
         "rank": 5,
         "song_title": "With",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
           "kind": "same"
         }
@@ -438786,7 +439637,7 @@ const SITE_DATA = {
         "rank": 10,
         "song_title": "Inside Out",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
           "kind": "same"
         }
@@ -438795,7 +439646,7 @@ const SITE_DATA = {
         "rank": 11,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
           "kind": "same"
         }
@@ -438804,7 +439655,7 @@ const SITE_DATA = {
         "rank": 16,
         "song_title": "Pretty Girl",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
           "kind": "same"
         }
@@ -438817,7 +439668,7 @@ const SITE_DATA = {
         "rank": 7,
         "song_title": "With",
         "artist_text": "리센느",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
           "kind": "same"
         }
@@ -438826,7 +439677,7 @@ const SITE_DATA = {
         "rank": 14,
         "song_title": "백화요란 (Inside Out)",
         "artist_text": "리센느",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
           "kind": "same"
         }
@@ -438835,27 +439686,19 @@ const SITE_DATA = {
         "rank": 16,
         "song_title": "LOVE ATTACK",
         "artist_text": "리센느",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
           "kind": "same"
         }
       },
       {
-        "rank": 49,
+        "rank": 50,
         "song_title": "Deja Vu",
         "artist_text": "리센느",
-        "checked_at": "2026-12-19 11:56",
+        "checked_at": "2026-12-19 17:49",
         "change": {
-          "kind": "same"
-        }
-      },
-      {
-        "rank": 100,
-        "song_title": "Pinball",
-        "artist_text": "리센느",
-        "checked_at": "2026-12-19 11:56",
-        "change": {
-          "kind": "same"
+          "kind": "down",
+          "delta": 1
         }
       }
     ],
