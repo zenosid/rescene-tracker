@@ -1,5 +1,5 @@
 const SITE_DATA = {
-  "generated_at": "2026-12-19 17:49",
+  "generated_at": "2026-12-19 20:38",
   "operator_contact": "네이버 카페 '리시안셔스' '첸드' 쪽지",
   "refresh_interval_minutes": 30,
   "archive": [
@@ -439706,22 +439706,22 @@ const SITE_DATA = {
     "apple_music_jp": [],
     "flo": [
       {
-        "rank": 7,
-        "song_title": "With",
-        "artist_text": "RESCENE (리센느)RESCENE (리센느)",
-        "checked_at": "2026-12-18 21:10",
-        "change": {
-          "kind": "up",
-          "delta": 1
-        }
-      },
-      {
         "rank": 8,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE (리센느)RESCENE (리센느)",
-        "checked_at": "2026-12-18 21:10",
+        "checked_at": "2026-12-19 20:38",
         "change": {
-          "kind": "new"
+          "kind": "same"
+        }
+      },
+      {
+        "rank": 9,
+        "song_title": "With",
+        "artist_text": "RESCENE (리센느)RESCENE (리센느)",
+        "checked_at": "2026-12-19 20:38",
+        "change": {
+          "kind": "down",
+          "delta": 2
         }
       }
     ]
@@ -439732,6 +439732,14 @@ const SITE_DATA = {
         "date": "2026-12-19",
         "type": "팬사인회",
         "title": "[PULSE] 대면/영상통화 팬사인회 by MYSTAR GOODS (06:00 AM)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2026-12-19",
+        "type": "방송",
+        "title": "MBC <놀면 뭐하니? '95 서울가요제> (09:30 AM)",
         "note": "출처: Mnet Plus 공식 스케줄",
         "is_estimated": false,
         "mention_count": 1
