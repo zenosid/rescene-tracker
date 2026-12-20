@@ -1,5 +1,5 @@
 const SITE_DATA = {
-  "generated_at": "2026-12-21 06:13",
+  "generated_at": "2026-12-21 07:56",
   "operator_contact": "네이버 카페 '리시안셔스' '첸드' 쪽지",
   "refresh_interval_minutes": 30,
   "archive": [
@@ -7,6 +7,572 @@ const SITE_DATA = {
       "date": "2026-12-21",
       "date_display": "2026년 12월 21일",
       "items": [
+        {
+          "title": "CU 리센느 삼각김밥 6종·호빵 3종 출시! 포켓CU 예약 일정과 매장 출....",
+          "link": "https://blog.naver.com/windsomuch-/224524540898",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 취향 있는 소비를 위한 정보 매거진",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이, 눈물의 휴방 선언…'안원잘부'에 무슨 일이 있었을까?",
+          "link": "https://blog.naver.com/narakas/224524543789",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 이준성공",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이 ‘안원잘부’ 휴방, 무엇이 쉬어 가는 걸까?",
+          "link": "https://blog.naver.com/aitrearc/224524549917",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 방송연예 중계차",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 잘나가던 유튜브 채널 돌연 휴방…팬들이 아쉬워하는 ....",
+          "link": "https://blog.naver.com/zeroq8181/224524550559",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 세상 모든 이슈",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 결국 눈물로 전한 유튜브 장기 휴방 소식…갑작스러운....",
+          "link": "https://blog.naver.com/dldbswo2883/224524476460",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · dldbswo2883님의블로그",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느를 알린 유튜브인데…안원잘부 휴재에 팬들이 아쉬운 이유",
+          "link": "https://blog.naver.com/chuandao7202/224524556080",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · TREND by DooDoo",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "안원잘부 휴방, 리센느 원이 눈물의 장기 휴재 발표 이유와 복귀 시....",
+          "link": "https://blog.naver.com/ljh51313/224524559847",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 스타이슈픽 | 연예·스타·영화",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "“팬들은 기다리는데 향수 판매?”…리센느 유튜브 휴방에 불만 폭....",
+          "link": "https://blog.naver.com/soruxx/224524565427",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 정보한스푼",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "RESCENE - Glow Up [방울방울 맺힌 순수한 신뢰]",
+          "link": "https://blog.naver.com/kali0s_kpop/224523926754",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · KPOP학개론",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "CU 리센느 콜라보 먹거리 14종 & 띠부씰 190종 총정리 (포켓CU 재고조회....",
+          "link": "https://blog.naver.com/spendingspree/224524569043",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · revedelamarie님의블로그",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이 안원잘부 장기 휴방 이유 구독자 249만 눈물 소속사 공....",
+          "link": "https://blog.naver.com/hae-yee/224524571994",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 해이 HAE-YEE | 트렌드 & 라이프",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느, 자신들을 키워준 유튜브 '안원잘부' 장기 휴방…이 인기가 ....",
+          "link": "https://blog.naver.com/huchamna/224524572746",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 즐거운 인생",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이, 250만 유튜브 ‘안원잘부’ 장기 휴방…전성기에 멈춘 ....",
+          "link": "https://blog.naver.com/ymr000128/224524574414",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · ymr000128님의 블로그",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "\"그건 가요대전에서 보세요\"… 이지혜 딸, 리센느와 한 무대",
+          "link": "https://blog.naver.com/mw5114/224524575424",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 핫딜노트 | 오늘의 특가",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "“바빠서 시간도 못 내준다니”...리센느 ‘안원잘부’ 장기 휴방에....",
+          "link": "https://blog.naver.com/yusuru3/224524576264",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 글로소득을 꿈꾸는 자",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이 안원잘부 장기 휴방, 요즘 활동과 연말 일정 총정리",
+          "link": "https://blog.naver.com/kim_seeman/224524577944",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · Issue Check",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 유튜브 휴방 12월 20일 선언, 12월 업로드 4편 내역과 중단 배....",
+          "link": "https://blog.naver.com/throughput2609/224524578328",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 이슈 체크로그",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느만의 독보적인 차별점이었던 '안원잘부' 장기 휴재 공지, 대....",
+          "link": "https://blog.naver.com/lifehigh930/224524580537",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 라이프하이님의 블로그",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이, 팬들도 놀란 '안원잘부' 휴방 선언…잘나가는데 왜 멈....",
+          "link": "https://blog.naver.com/lovein_11/224524580859",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · Jane's 핫이슈노트",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "“한 번밖에 없는 기회”.. 이지혜 모녀와 무대 앞둔 리센느 원이 눈....",
+          "link": "https://blog.naver.com/starsports_now/224524581219",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 트렌드 리플레이",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "RESCENE 리센느 (원이+리브+미나미+메이+제나)를 응원합니다",
+          "link": "https://cafe.naver.com/re5cene/163147",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "원이",
+            "리브",
+            "미나미",
+            "메이",
+            "제나"
+          ]
+        },
+        {
+          "title": "PULSE (Album Live) · RESCENE (리센느)",
+          "link": "https://cafe.naver.com/drhp/2697195",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 닥터헤드폰",
+          "time": "07:56",
+          "category": "Live",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "1일1리센느16일차",
+          "link": "https://cafe.naver.com/re5cene/163210",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "1일 1리센느 64일차",
+          "link": "https://cafe.naver.com/re5cene/163242",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "07:56",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "구독자 249만 유튜브 돌연 장기 휴방…리센느 영상 댓글창 발칵 뒤집혔...",
+          "link": "https://www.wikitree.co.kr/articles/1184900",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "07:46",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "구독자 249만 유튜브 돌연 장기 휴방…리센느 영상 댓글창 발칵 뒤집혔다 - 위키트리",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IU0xsdWhydTJldFF6a1JIb09IdWtHVHlJQnZuTHFfNUF5NXU5eFcydVBBbWEwTGhFOTVsTk9MX0N0Zk9UTzNFSmo1VVQ0cjRUZ0FsbTFR?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:44",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "놀면 뭐하니 미나미, 서울가요제 수상",
+          "link": "https://www.bntnews.co.kr/article/view/bnt202612210050",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "07:44",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "“갑자기 잘 돼 혼란스러워”…리센느 원이, 눈물의 유튜브 장기 휴방 - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE56eUJLSUVFVl9wSzdGNjF5RjctT09MMXVkSXJMM1l1QlVMZ0kxU3JOSFBlRHJUNS1vQ1A0eExmaGU4Rl9EaXd0blJSN0E2NThza1NjeXl1SUk?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:31",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "안원잘부 리센느 원이, 장기 휴방 이유 - bnt뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBac0NyMndmakozWk1pNGZiUkpyR2Y5dWt2aXdMaFc0N3c1dXd6OEI5RXlyUXVydlBia2JsR3JsQ3RHRi1Za1NGSUtXbllIcnhCMWhaVGtXcGYteHhKeGxLUGY3YTk?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:26",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "“바빠서 시간 안내줘” 리센느 키운 ‘안원잘부’ 장기 휴방 돌입, 원...",
+          "link": "https://www.newsen.com/news_view.php?uid=202612210704352410",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "07:23",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "“바빠서 시간 안내줘” 리센느 키운 ‘안원잘부’ 장기 휴방 돌입, 원이 눈물에도 싸늘한 팬심 - 뉴스엔",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5fX1BoVmg4cVBPcXN5T3VhQ3EwZUY0aWlDZ0p6Zk9mOU9ZQnlXY2dZM0pDMVFMQ2FhNHJjRmRhUXNrcGxOTWg1TTZXZDF2c0Y4TVhJeUVkblVBYmpkOUt0c2xXdmx2OXVINTNJanRjbTZQMkhnelFCZzFDaw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:22",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느, 향수팔 때가 아닌데…어렵게 뜬 유튜브 장기 휴방, \"팬보다 돈이...",
+          "link": "https://www.sportschosun.com/entertainment/2026-12-21/202612210100119130009107",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "07:14",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "[S노트-2026 연말결산] BTS·스키즈·에이티즈에서 아일릿·리센느·코르...",
+          "link": "https://www.slist.kr/news/articleView.html?idxno=791202",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "07:10",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "\"잘 돼서 혼란\" 원이한테 왜 그래..유튜브 휴재 책임론? 비판 보단 기다...",
+          "link": "http://www.osen.co.kr/article/G1112925671",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "07:05",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 역주행 이끈 '안원잘부' 장기 휴방…\"잠깐일까 봐 무섭다...",
+          "link": "https://www.slist.kr/news/articleView.html?idxno=791200",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "07:02",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느, 제 발로 복을 걷어찬 것일까 [MD포커스] - 마이데일리",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ySkxELUxjWGhkblpJNUtsR1YyeGpESTNHaHYxd0FtRUloZlZnVldzUFN5TjlXdXFoR2FtZndUYm0tZHFMRU9hekFzdzkzd0xGTjZ0bGlDdXM4SUVkbV9MSg?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:00",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "'2026 역주행 신화' 리센느 원이, 유튜브 채널 '안원잘부' 장기 휴방 발...",
+          "link": "https://www.nocutnews.co.kr/news/6624561?utm_source=naver&utm_medium=article&utm_campaign=20261221065635",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "06:57",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "'2026 역주행 신화' 리센느 원이, 유튜브 채널 '안원잘부' 장기 휴방 발표 - 노컷뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UV2VseUx3YkVoUjNvMUNtM2RLREpPcFpZMmtBMkhQcmVZRktCclp3bEpQZGFLOHdSMGxqMUdnd3pOZDhMRFQ1bUFFU3c2dUpyN1E?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "06:55",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "\"갑자기 잘 돼 혼란\" 리센느, 주 40개 스케줄·하루 수면 1시간…결국 '안원잘부' 휴방 [엑's 이슈] - 엑스포츠뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVRTNTR1IxWFl3c2psQVdkTWJMOHhVc2REOHlHUk5qODdOV2lDOFktZXZ3QmZHMzNfempvbFFGZHQ4TDN6VFVjNld4R3FyNU1EaThHUg?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "06:47",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "\"갑자기 잘 돼 혼란\" 리센느, 주 40개 스케줄·하루 수면 1시간…결국 '...",
+          "link": "https://www.xportsnews.com/article/2230607",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "06:47",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "장원영 제친 리센느 원이…걸그룹 브랜드평판 1위 이변 - 핀포인트뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ta3lZREdHRjV2WUJJeTFHU1E3LXRfU3k2Y25ENUNDeER4X1lwY2hNQ0N5dVFJbHZNdEdCaXlHUXBSQ2tldVBmWk1pVDg0TG83Z0Z3dkNfQlNlYzd5anI0RVluVHM1anBJSklUdmZUOUg5MUHSAXdBVV95cUxNRElfcGJja0xrOVhST0VGOXpDd2xoSUMwQmNNcW9kS0lidzVsVHJZa0xVRUItR3VpOGk4aUE4bDFoX1VYMkZOdFVpS1BUS2doUHVQMjVMMGpjb29TdmpVRU5UMWpvN1RudmlsZ1FIQUJTWU45YXlpOA?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "06:43",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이 유튜브 채널 '안원잘부' 장기 휴방…촬영 일정 부족에 콘텐츠 한계 - 전남일보|진일보",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBaVnFnRldzRFFDWndkdThvcWtYZURnRkhoS0pPaFItNEQ0SzdFSlczc1BiR2NDc2x2bVBRM1pIR3lpdUZ2WDFxb1R4UWxTdHE1RTJJZWtYaXVUZFFMUEphRmloQ3Y4Z2tQN2YtLWNVWQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "06:38",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이 유튜브 채널 '안원잘부' 장기 휴방…촬영 일정 부족에 콘텐...",
+          "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095494",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "06:38",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "'안원잘부' 리센느 역주행 첨병인데 휴방-성공의 역설",
+          "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97172",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "06:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "[빅데이터로본다] 걸그룹 개인 2026년 12월 브랜드평판... 1위 리센느 원이, 2위 아이브 장원영, 3위 리센느 미나미 - 일간투데이",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9XQ0RHOTZBNzBXS1BVRkZ3UThjamcxbFNEbDJqazdodGZkRU1rcGN4UC1WSWdYZW9OSHJEWm1UTWlpMUd5cEFDNEMyb3JfSm1xVWFmamZUUmpxZGNWTVpvYXZUTnBGN3BxUVVZ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "06:19",
+          "category": "기타",
+          "members": [
+            "원이",
+            "미나미"
+          ]
+        },
+        {
+          "title": "\"잠깐 잘된 걸까 봐 무서워\"…리센느 원이, '안원잘부' 휴재 알리며 눈...",
+          "link": "https://www.mt.co.kr/entertainment/2026/12/21/2026122105593726605",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "06:12",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이 ‘안원잘부’ 장기 휴방 발표…전성기 속 숨 고르기 - 스페셜타임스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTR0h3N1dXb1BlbUZJYnJzWjByZ0xfMkZXZVhuYWpDOC1taHpyMm8yeEV5cFFscHNxMG5OLTd4NkN1VDNWaEZveXBGd3lJdUgxcU8yT1pNb2hjdlRWajBlQnhpeW1XdU5GSDFWLW9FMXVySWM?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "06:11",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "\"내 딸 '연예대상' 무대, 예능으로 봐라\" 이지혜 논란 속..\"단 1번의 기회\" 리센느 원이 눈물 [스타이슈] - 스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8tX0xRVTlRcFpVdHRaX0l1cGlDYk5XbThhTkVOMEplWExQbVdCcGxyS1A5Nl9vTVRQc3RrQ0NxZzVQWnBTOEw0WVk0ckpyZWpSdXdqYVh0LWQybzdBR0E5ZHB2WS0zV01wZWE1QjZhWHFMUUk?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "06:00",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "“갑자기?”vs“이해돼”…리센느 원이 ‘안원잘부’, 장기 휴방 전격 ...",
+          "link": "https://www.sportsseoul.com/news/read/1657797?ref=naver",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "05:55",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "\"리센느 알린 채널인데\" 결국 장기 휴재..원이 눈물·팬들 아쉬움 - 스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdU8yN0lwa0U5dTBaQ2g4MmVOZ2w3Qk9jdUZHTEU3ZGI1Yi1Cb2dfLVMtSFl4NWc3cWc3NFEtLU1nbmFncmFRSGo1SG8tY0RaVGNUdnh1RTQ5aWJEcldYcWJDSGNzRHlSbVQyMEJJLUdWYW9HSjFyTk5tOWw3d3BfSU5PQ2g?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "05:54",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "“갑자기?”vs“이해돼”…리센느 원이 ‘안원잘부’, 장기 휴방 전격 발표 [SS이슈] - 스포츠서울",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1KUm1TQ2xvMXA3TGRJWkhpZ0xSaENqb1o4TnFmWXhEaXFBOFZSdHI1X25uU2FnQWo0VVdEdVNKMlZ5MjhxeU5fY1k5QUxZczRBN3ByLVpEN3M?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "05:54",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
         {
           "title": "댓글 2만 개 폭발! 리센느 역주행 이끈 '안원잘부' 휴방 선언…팬들....",
           "link": "https://blog.naver.com/enkiwisdom/224524437364",
@@ -442838,120 +443404,130 @@ const SITE_DATA = {
         "rank": 5,
         "song_title": "With",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
-          "kind": "down",
-          "delta": 1
+          "kind": "same"
         }
       },
       {
         "rank": 8,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
-          "kind": "down",
-          "delta": 2
+          "kind": "same"
         }
       },
       {
         "rank": 10,
         "song_title": "백화요란 (Inside Out)",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
-          "kind": "down",
-          "delta": 2
+          "kind": "same"
         }
       },
       {
         "rank": 12,
         "song_title": "Deja Vu",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
-          "kind": "down",
-          "delta": 1
+          "kind": "same"
         }
       },
       {
         "rank": 15,
         "song_title": "Pretty Girl",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
-          "kind": "down",
-          "delta": 2
+          "kind": "same"
         }
       },
       {
         "rank": 48,
         "song_title": "Runaway",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
-          "kind": "down",
-          "delta": 24
+          "kind": "same"
         }
       },
       {
         "rank": 69,
         "song_title": "Pinball",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
-          "kind": "down",
-          "delta": 38
+          "kind": "same"
         }
       },
       {
         "rank": 92,
         "song_title": "Finest Thing",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
-          "kind": "down",
-          "delta": 30
+          "kind": "same"
         }
       },
       {
         "rank": 97,
         "song_title": "MEME",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
-          "kind": "down",
-          "delta": 50
+          "kind": "same"
         }
       },
       {
         "rank": 100,
         "song_title": "Dragon",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
-          "kind": "down",
-          "delta": 48
+          "kind": "same"
         }
       }
     ],
     "genie": [
       {
-        "rank": 31,
+        "rank": 9,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
-          "kind": "same"
+          "kind": "up",
+          "delta": 22
         }
       },
       {
-        "rank": 32,
+        "rank": 13,
         "song_title": "With",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
-          "kind": "same"
+          "kind": "up",
+          "delta": 19
+        }
+      },
+      {
+        "rank": 46,
+        "song_title": "Pretty Girl",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-21 07:56",
+        "change": {
+          "kind": "new"
+        }
+      },
+      {
+        "rank": 48,
+        "song_title": "Deja Vu",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-21 07:56",
+        "change": {
+          "kind": "new"
         }
       }
     ],
@@ -443031,7 +443607,7 @@ const SITE_DATA = {
         "rank": 7,
         "song_title": "With",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
           "kind": "same"
         }
@@ -443040,54 +443616,58 @@ const SITE_DATA = {
         "rank": 9,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
           "kind": "same"
         }
       },
       {
-        "rank": 11,
+        "rank": 14,
         "song_title": "Inside Out",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
-          "kind": "same"
-        }
-      },
-      {
-        "rank": 26,
-        "song_title": "Deja Vu",
-        "artist_text": "RESCENE",
-        "checked_at": "2026-12-21 04:42",
-        "change": {
-          "kind": "same"
+          "kind": "down",
+          "delta": 3
         }
       },
       {
         "rank": 27,
         "song_title": "Pretty Girl",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
           "kind": "same"
         }
       },
       {
-        "rank": 81,
+        "rank": 36,
+        "song_title": "Deja Vu",
+        "artist_text": "RESCENE",
+        "checked_at": "2026-12-21 07:56",
+        "change": {
+          "kind": "down",
+          "delta": 10
+        }
+      },
+      {
+        "rank": 82,
         "song_title": "Runaway",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
-          "kind": "same"
+          "kind": "down",
+          "delta": 1
         }
       },
       {
-        "rank": 117,
+        "rank": 108,
         "song_title": "Pinball",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
-          "kind": "same"
+          "kind": "up",
+          "delta": 9
         }
       }
     ],
@@ -443098,7 +443678,7 @@ const SITE_DATA = {
         "rank": 10,
         "song_title": "Inside Out",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
           "kind": "same"
         }
@@ -443107,7 +443687,7 @@ const SITE_DATA = {
         "rank": 12,
         "song_title": "With",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
           "kind": "same"
         }
@@ -443116,7 +443696,7 @@ const SITE_DATA = {
         "rank": 133,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
           "kind": "same"
         }
@@ -443125,7 +443705,7 @@ const SITE_DATA = {
         "rank": 171,
         "song_title": "Deja Vu",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
           "kind": "same"
         }
@@ -443148,7 +443728,7 @@ const SITE_DATA = {
         "rank": 5,
         "song_title": "With",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
           "kind": "same"
         }
@@ -443157,7 +443737,7 @@ const SITE_DATA = {
         "rank": 10,
         "song_title": "Inside Out",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
           "kind": "same"
         }
@@ -443166,7 +443746,7 @@ const SITE_DATA = {
         "rank": 11,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
           "kind": "same"
         }
@@ -443175,7 +443755,7 @@ const SITE_DATA = {
         "rank": 16,
         "song_title": "Pretty Girl",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
           "kind": "same"
         }
@@ -443185,39 +443765,40 @@ const SITE_DATA = {
     "youtube_jp": [],
     "apple_music_kr": [
       {
-        "rank": 7,
+        "rank": 8,
         "song_title": "With",
         "artist_text": "리센느",
-        "checked_at": "2026-12-21 04:42",
-        "change": {
-          "kind": "same"
-        }
-      },
-      {
-        "rank": 15,
-        "song_title": "백화요란 (Inside Out)",
-        "artist_text": "리센느",
-        "checked_at": "2026-12-21 04:42",
-        "change": {
-          "kind": "up",
-          "delta": 1
-        }
-      },
-      {
-        "rank": 16,
-        "song_title": "LOVE ATTACK",
-        "artist_text": "리센느",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
           "kind": "down",
           "delta": 1
         }
       },
       {
-        "rank": 58,
+        "rank": 16,
+        "song_title": "백화요란 (Inside Out)",
+        "artist_text": "리센느",
+        "checked_at": "2026-12-21 07:56",
+        "change": {
+          "kind": "down",
+          "delta": 1
+        }
+      },
+      {
+        "rank": 17,
+        "song_title": "LOVE ATTACK",
+        "artist_text": "리센느",
+        "checked_at": "2026-12-21 07:56",
+        "change": {
+          "kind": "down",
+          "delta": 1
+        }
+      },
+      {
+        "rank": 59,
         "song_title": "Deja Vu",
         "artist_text": "리센느",
-        "checked_at": "2026-12-21 04:42",
+        "checked_at": "2026-12-21 07:56",
         "change": {
           "kind": "down",
           "delta": 1
