@@ -1,5 +1,5 @@
 const SITE_DATA = {
-  "generated_at": "2026-12-22 09:10",
+  "generated_at": "2026-12-22 09:52",
   "operator_contact": "네이버 카페 '리시안셔스' '첸드' 쪽지",
   "refresh_interval_minutes": 30,
   "archive": [
@@ -7,6 +7,516 @@ const SITE_DATA = {
       "date": "2026-12-22",
       "date_display": "2026년 12월 22일",
       "items": [
+        {
+          "title": "이지혜 '딸 특혜 논란'에 리센느 합동 무대 취소! \"만 8세 딸 악플 노....",
+          "link": "https://blog.naver.com/lifehigh930/224526032657",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 라이프하이님의 블로그",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 유튜브 휴방 이유는? 구독자 249만 명 ‘안원잘부’ 장기 휴....",
+          "link": "https://blog.naver.com/audi9102/224526040544",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · audi9102님의 블로그",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 안원잘부 장기 휴방 결정, 다 이유가 있었다",
+          "link": "https://blog.naver.com/croso2/224526045931",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 매일매일 트렌드 노트",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 백화요란 멜로디·피아노 3단 악보, 유리 온실 안에서 먼저 ....",
+          "link": "https://blog.naver.com/akbosoop/224520109382",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 악보의숲 블로그",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "오늘의 추천노래 미나미 of RESCENE - 날 위한 이별[듣기/가사]",
+          "link": "https://blog.naver.com/minggo1010/224523817354",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 플라밍고의 나누고 싶은 공간",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "리센느 콘서트 취소표 예매 방법, 취켓팅 시간 및 성공 꿀팁 (첫 단....",
+          "link": "https://blog.naver.com/rlaengks1276/224525514359",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · rlaengks1276님의블로그",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이 프로필 나이 키 본명, 운전 연수받던 걸그룹 리더가 연....",
+          "link": "https://blog.naver.com/dramanerd/224525438778",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · dramanerd님의 블로그",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "[판타지] \"내가 마녀라고?\" <헥스 마녀왕국> 후기 리센느 OST까지",
+          "link": "https://blog.naver.com/no1savage/224526070760",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 무비 아카이브: Movie Archive",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "CU 리센느 삼각김밥 호빵 콜라보 출시일 가격 띠부씰 예약방법 총정....",
+          "link": "https://blog.naver.com/eatandday/224526073253",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 맛있는 하루",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느, 한국갤럽 올해의 가수 30대 이하 4위·11.9%…'러브 어택' 5위....",
+          "link": "https://blog.naver.com/augustar_8/224526076329",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · Augustar님의블로그",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "이지혜 딸 태리 결국 리센느 합동 무대 포기, “우리 아이는 작은 무....",
+          "link": "https://blog.naver.com/celebnote_1004/224526086322",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 방구석시청자",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 vs 안원잘부 대조 | 촬영 시간 변화가 가져온 휴재 결정",
+          "link": "https://blog.naver.com/afirefly/224525971122",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 뉴스TUBE",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이 안원잘부 장기 휴재 논란 결국 긴급회동! 토사구팽 의....",
+          "link": "https://blog.naver.com/rugrskgksg/224526093775",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 똑똑한 생활 가이드",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "5분 만에 3회차 완판…리센느 첫 단독 콘서트, 전국 투어로 번졌다",
+          "link": "https://blog.naver.com/onsale7979/224526099464",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 말문트임 | 오늘 써먹는 대화 소재",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "이지혜 딸, 리센느 합동무대 결국 취소",
+          "link": "https://blog.naver.com/todayupdate/224526102908",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · Today Update",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "이지혜 딸 리센느 합동 무대 취소, 13년 전에는 달랐다?",
+          "link": "https://blog.naver.com/sehwanii777/224526101801",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 오늘의 화제, 픽이슈가 픽하다",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "249만 유튜브도 쉬어가며 준비했는데.. 리센느 연말 무대 논란 정리",
+          "link": "https://blog.naver.com/dasom116/224526106767",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 클레어의 소소로그 | 리빙&여행 큐레이션",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "이지혜 딸 리센느 합동무대 결국 취소, 연예대상 8일 앞두고 무슨 일....",
+          "link": "https://blog.naver.com/semoi_zip/224526111004",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 세상의 모든 이슈!",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "이지혜 딸 태리, 리센느 합동무대 결국 취소한 이유",
+          "link": "https://blog.naver.com/migun16/224526113331",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 온에어",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "이지혜 딸 연예대상 무대 취소 리센느 합동 무대 특혜 논란에 “엄....",
+          "link": "https://blog.naver.com/ghtjd2265/224526115658",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 세모경제",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "RESCENE 리센느 (원이+리브+미나미+메이+제나)를 응원합니다",
+          "link": "https://cafe.naver.com/re5cene/164950",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "원이",
+            "리브",
+            "미나미",
+            "메이",
+            "제나"
+          ]
+        },
+        {
+          "title": "멜론 주간인기상 미나미 투표",
+          "link": "https://cafe.naver.com/re5cene/165048",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "멜론 주간인기상 미나미 투표 완료 1등가잣!!!",
+          "link": "https://cafe.naver.com/re5cene/165064",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "원이도시락 포카 교환",
+          "link": "https://cafe.naver.com/re5cene/165074",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "09:52",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "이지혜, 딸 태리 '특혜 논란'→리센느 합동 무대 취소...\"엄마로서 마음...",
+          "link": "https://www.slist.kr/news/articleView.html?idxno=791604",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "09:50",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 신드롬, 30대 이하 톱4 [올해의 인물] - 스포츠Q",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5SYzBzR1Vfd3NUSURRS0ZYaVdqa3lFWWJZOHVsYWVNRnJnZXlRWTNPQXpKZEI3RWVJbkYwbU0yc3FaU0k3eXV5S0tpVGkwZlpsaUluRDVxeUFMbFJTYW9vTHdzVjlKRUhEaXc?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "09:19",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "문재완♥이지혜, '딸 특혜 논란'에 백기→리센느 무대 안선다…\"마음 무...",
+          "link": "https://mhnse.com/news/articleView.html?idxno=1745283",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "09:17",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "\"8살 딸, 악플 노출 안돼\"...이지혜, 리센느와 합동 무대 취소 - 파이낸셜뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA4TGJVVjdSaTJETUNxTlV6RTBGTDRGdVdqZVNhR3Z6bldxbXRsZWdLQXdKOUIteF96d1JkRkd5NFM1R2pmczljNnd0WmdJS2dadUFJNlNPRXUxdw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "09:13",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "\"무분별한 악플\"-\"기회박탈\" 이지혜, 딸 논란 터진 리센느 합동공연 취소 기싸움[SC이슈] - 조선일보",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdFhyS2JKSWMxTnlpUEtnQ2pUbDI2VTZHcHZRU3BlU0FBRF8zWWpJOTZrWmxQeDlWT1NHMFVkUE16dUEwVVVIU3BIX0twanFkMkdUakExd1FZMF9RSW83d1NyY3RrQU5rSDlnY21hVWdORjlQOWI1bjlxNTM0ZjZJdlJfX0hKWnF5WVotZGo2RklRN2k2?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "09:12",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "이지혜, 딸·리센느 합동 무대 결국 취소…“특혜 비칠 점 인지” - 동아일보",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IVi1wbk9VMEFVdHhqZ19uU3oxTUhTY2ZHdDJPQVJVWVBQcGJRWmI2SjYzUzJaeE9FRjZqU3RmZjY4bmJHbUJkSEE2TzZLekExSUtrekE5NGVIMmllLTcyWWEteWJmQlpBOVY0cDdMQ3pzVTRWUU1TSUJuR0lvd9IBZkFVX3lxTE9sb0tqdWNWQ0NFcHdLeXlpUWJlcElBTzlCV2xTRVFacGVBT2p0YTVkZlRiSGlUN0xHY3pKOHVMSWxWOERLQzlCQjRPRUZLaDBTUldoZWh1ZlZaeHByeWsyLWJWVWh2UQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "08:26",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "'딸 특혜 논란' 이지혜, 리센느와 연말 특별 무대 안 선다 - 한국경제",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9kZFpPckgzdzRlVjI2dWV2U0RyQnZITW9UVmc3RUtIbHpvcHhnZTVLM3NYd2tvRkE5MDVsMDlBZHJGekFyblZBSmVLeHlHWXl6dzlrSVJleXU1Zw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "08:21",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "이지혜 \"태리 악플 노출 맞지 않아…리센느 합동무대 안 오를 것\"(전문) - 조이뉴스24",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1EOGZEc0N5dVhGeExGMXNQbVNsb3RpSnN0Z0ZWdUlOOVo1dDRySFM3dzFSVWF6a3V3VXBSV0REMGFMOTJCRVZZcHljTktfVmM?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "08:20",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "‘특혜 논란’ 이지혜, 결국 백기 들었다…“딸X리센느 합동무대 취소” - 스포츠경향",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE43YkppMUs2SmlZZklzd3k5ZE9SQ1hGT0Q4OEpyVlBQRUxnam5maVVKbE9zbkEtdTFISGVpSU04WDJYN2NRNXFvRUFQZjJlNW84UFpCNVlwcWx6eWVVNGfSAWNBVV95cUxOU1FsaFJwd1ZTZV9BRkVtYXprSFVYbXN3R2FCVlRzYks0QXg1YUVGUEt1SnRySENXektBempTdGVaYUx2Rng5cFdrLTJXMzREd24ydWlSbzNBWlhRRjBqRl9fMFE?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "08:19",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "'아이돌 지망생' 딸 특혜 논란에…이지혜, 리센느 합동무대 취소 \"특혜 의도 아냐\" - SPOTV NEWS",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2Y3A0azJmbU5QcGR4QlRBb3VxcFo3UDh3NDREdWttaW5VZ0VMcC1wMDFOYUtvZk94LWxlbjJyejJpcW1DSVJSTGtrWG9xNnFZZnQyQTdRR1V0ajBuVUNHYnpMYUU4em9BMEtydEFQRXg?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "08:18",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "“딸이 악플에 노출 맞지 않다고 판단”…리센느와 특별무대 취소한 이지혜, 왜? - 매일경제",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBPc01jOXcyVmYxQUtQMnVmOHVhVVVVU09VOEJvWmEzVFNWYnpZWFZ0blhIS09zeEhURXV1Z25SQVg4ZjBxYWsyT2twWnFQbVVDOUZDYg?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "08:04",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "안원잘부 신화 쓴 리센느, 너무 잘돼서 유튜브 멈춘다…구독자 249만 모은 원이의 역설 [Oh!쎈 이슈] - Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRkRPaV84OXpYS0hXQ2h4UVc2cU8wYUVVSEpPeW5WT2JqN0VINHBlMV9CUnlJTG15S1h3TGx0R1h5ZGRmUE5mTk1fa2k0ay02NF9VQWFyTVMxWG5kbU00TkJ5dHM0Um1KMktGM04zZGwzemh1QVFITnF0MU1GSndidzNrTVN6T0tSM2Rub1ZHazIwTGPSAacBQVVfeXFMT1lTaXVsSWNtRm12VU1iT0NtRXN3WEZtTEFPZENVdEpGdzYzNEFyNC1oS2J0S1JnV01ubFFWcmxsRlJIVmF1UklVMFY5dUpDQVR0MkJxU2F6NmU3QU82enRLVWIyMVFPeUZrcnRNM1phbFV4Z0FDTWdqYmtaVDNVXzU5SzNvUk5rdTM3ZU1DMXQwRElxbGlFNTJhODFYYUM5WjV4aFVaSzQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:51",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "“이지혜 딸이 왜 나와?”…리센느 합동무대 ‘연예인 특혜’ 논란에 결국 ‘취소’한 이지혜 - 헤럴드경제",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBVcG5ad1I4eUZZMW9ta0d2ekdOY0szOWVCLWVLOTBzampDY1YwOE9TXzBWRFRxcFp1b2NlcGd2RlItT19RRTZ2cFhBSk9ZMlRRcWZCbUp3?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:48",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "8살 딸에 악플…‘연예인 자녀 특혜논란’ 이지혜, 결국 태리와 리센느 합동무대 취소[Oh!쎈 이슈] - 미주중앙일보",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SMGFMSU54RmZhV1p0V21ENkVNeXR5S0F3ZTRpR3VjcEI3NU5VU3hpdEJsZ2Q3M3JocWNTWmhnZnRRem1CRDBrSjBIaENuQmk3d3BvZmNLU3RjMVktNlQ3Q2FB?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:34",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "[잇슈 컬처] 리센느 유튜브 장기 휴재…누리꾼 ‘갑론을박’ - KBS 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPTzc5SXdaZ0Z1aV9iX1RkV241eUcweXBpemoySEhSdlJvUXpIR2xaelVuNEVySkxhd255R0VhSG0wblZnTFVQd0RwY2h1MUFwcWJQYWs2NWNWQnNsMDhMaUVvdFQ0UQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:21",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "[문화연예 플러스] 리센느 알린 일등 공신 채널 휴방‥'토사구팽' 논란 - MBC 뉴스",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE53bHJlVW8xcGZvSUxaUS0tdlVpQkR0TTlCZEp1WmxpVWFvYzNBX3BhdTFsT0dMUEpfQWVURjlPM2hqSWRHVlRPYUxfSTlHcGcteUZZV09LUGlnZGoyYmx5WXZaMEVfNndoMElwV0h1bGZvcnRaeC1LcUM4RdIBe0FVX3lxTE42dWRjYlFOTVU1ZnFqWDJWLVhzRGxnU1lNbXpGMnRjWGJjMTl1dXZpT05Sek1MR29TZUlNRzZEZlNmaEVIUlR0LXFNRkZCeU4zZzdFQlBrUmNXelozYXlNN3VESF9MSHh6c0VFOEtWYndtdmlCUFBLcjZFNA?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:20",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "\"연예인 특혜, 인지\" 이지혜, 8살 딸 리센느와 연예대상 무대 안선다..SBS에 전달 [스타이슈][전문] - 스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0taFZwcjllMHNYYzBRdWs5SzZHaGZReVhOUkt6QlFaTnNTY1ZhSkg0X2dmZUNJQjNBR0swLUpJN1FWeHEzUmVPbEFhdXZZLW1zS0pXejA5MENnakQ5Qk5TSUZSVUJyRUdDTDU1SkxZLTEwNXc?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:18",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "이지혜, 딸 태리와 리센느 합동 무대 결국 취소… “엄마로서 마음 무겁다” - 일간스포츠",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RS0FvMTdHbHZEYWN3ZFFvcWR6VUlzU1RFcVBFOVUxX3dzRmgxUW0xUTVxTndtUzN3Q1dWOEFPT2VSeU1PVTVBbzRlNUNCSVluZGxYQk5RZGpNTFU?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:09",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "이지혜·딸 태리, SBS 연예대상 리센느 특별 무대 불참 - 이투데이",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5WaC0tSmF2aHRoOTREV2hsU21pMmt0WldaRE56d2dQcU91OXN3dzNNMEFDZURWNE9zaHpnNTRIakVCZzBrcmNkNTdJRklPODN0Mm1tRA?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:08",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느, `안원잘부` 잠시 멈춘다…아이돌 본캐 위한 필연적 선택 [MD포커스] - 마이데일리",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zLUVQWVNUZ0hnZVl2eFp6VG9vcFFwU082SkdtZzZIQlk4blpmbTZkTWl0alJLN2kzdnc0eURJY190MDItcEQzZlRTaHV6cWZWRVZjbWRvZFZZUGtVUFlXMjcyelFRZw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "07:05",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느, '안원잘부' 잠시 멈춘다…아이돌 본캐 위한 필연적 선택 [MD포커...",
+          "link": "https://www.mydaily.co.kr/page/view/2026122200172805907",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "07:05",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "\"이지혜 딸이 왜 나와\"...리센느 합동무대 특혜 논란에 결국 취소 - 머니투데이",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53ZUw3RXd3N1pLRTkxNXJ4OWRZVUs1N2ZzY1c2SXphWnlNS1hrOEF5YkZuT2lUOXVrUkJuZG05TldPQVJyTG1HcXFGNEw5YUJrMW01ZDFUeVRLZlE2SWpUYTB5T19obHRMMm9vZmxob25kNmvSAXhBVV95cUxOVlhtLXQyMkVaUjVUWFpCSGZnMTRHZ2xuZkNrTmJKQXc1NHJTU3FoaEtxTGlEWTNDODk4SmU5aTB2aU5wTzVuSkZnNmY0SDhtUmVtX29rUzBzc2p3WEp1VTNqQ0FCXzhPa2RsOFViLWUzRm9NSm5maHY?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "05:41",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
         {
           "title": "CU 리센느 콜라보 800만 개 돌파! 띠부씰 190종·호빵·삼각김밥 출시일....",
           "link": "https://blog.naver.com/0635i/224525828715",
@@ -468,6 +978,17 @@ const SITE_DATA = {
           "source_type": "news",
           "source_name": "구글 뉴스 - 리센느",
           "time": "00:52",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "성수동을 물들인 리센느의 향기 - 우먼스토리뉴스",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5Z2s1TXhXY2xaRFFSOHcxY0FFb2tKTHA5dXpXZG5pbFBtOTZ2MktlNk1nZ1IxTHVIWmVudHVWMy1aeDNpVV9iaW9TQ1hOYnd1NFdFUGxSc1UzZzhQTkp5dXNFU3FaOFlHT0o2aTA5dw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "00:00",
           "category": "기타",
           "members": [
             "전체"
@@ -1269,6 +1790,17 @@ const SITE_DATA = {
           "category": "기타",
           "members": [
             "미나미"
+          ]
+        },
+        {
+          "title": "리센느 원이, 입장 밝혔다 - YTN",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zSlcxcE1uUUVNT0JzcnBxVnZjeXJPdHVWRTVud3JXQ1ZtMVZYT3ZoWTVLUFRPTFg1ZWpMM01URzV6TlNIOGRVNHoyUTBtT00xRFg5SWtOa3BXM1gzLVE?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "14:34",
+          "category": "기타",
+          "members": [
+            "원이"
           ]
         },
         {
@@ -446055,118 +446587,147 @@ const SITE_DATA = {
         "rank": 5,
         "song_title": "With",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 17:01",
+        "checked_at": "2026-12-22 09:52",
         "change": {
           "kind": "same"
         }
       },
       {
-        "rank": 6,
+        "rank": 8,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 17:01",
+        "checked_at": "2026-12-22 09:52",
         "change": {
-          "kind": "up",
-          "delta": 1
+          "kind": "down",
+          "delta": 2
         }
       },
       {
         "rank": 10,
         "song_title": "백화요란 (Inside Out)",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 17:01",
+        "checked_at": "2026-12-22 09:52",
         "change": {
           "kind": "same"
         }
       },
       {
-        "rank": 11,
+        "rank": 12,
         "song_title": "Deja Vu",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 17:01",
+        "checked_at": "2026-12-22 09:52",
         "change": {
-          "kind": "same"
+          "kind": "down",
+          "delta": 1
         }
       },
       {
-        "rank": 16,
+        "rank": 22,
         "song_title": "Pretty Girl",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 17:01",
+        "checked_at": "2026-12-22 09:52",
         "change": {
-          "kind": "same"
+          "kind": "down",
+          "delta": 6
         }
       },
       {
-        "rank": 37,
+        "rank": 43,
         "song_title": "Runaway",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 17:01",
+        "checked_at": "2026-12-22 09:52",
+        "change": {
+          "kind": "down",
+          "delta": 6
+        }
+      },
+      {
+        "rank": 58,
+        "song_title": "Pinball",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-22 09:52",
+        "change": {
+          "kind": "down",
+          "delta": 4
+        }
+      },
+      {
+        "rank": 75,
+        "song_title": "Finest Thing",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-22 09:52",
+        "change": {
+          "kind": "up",
+          "delta": 1
+        }
+      },
+      {
+        "rank": 89,
+        "song_title": "MEME",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-22 09:52",
+        "change": {
+          "kind": "down",
+          "delta": 5
+        }
+      },
+      {
+        "rank": 93,
+        "song_title": "Dragon",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-22 09:52",
         "change": {
           "kind": "up",
           "delta": 2
-        }
-      },
-      {
-        "rank": 54,
-        "song_title": "Pinball",
-        "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 17:01",
-        "change": {
-          "kind": "down",
-          "delta": 3
-        }
-      },
-      {
-        "rank": 76,
-        "song_title": "Finest Thing",
-        "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 17:01",
-        "change": {
-          "kind": "down",
-          "delta": 16
-        }
-      },
-      {
-        "rank": 84,
-        "song_title": "MEME",
-        "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 17:01",
-        "change": {
-          "kind": "down",
-          "delta": 15
-        }
-      },
-      {
-        "rank": 95,
-        "song_title": "Dragon",
-        "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-21 17:01",
-        "change": {
-          "kind": "down",
-          "delta": 12
         }
       }
     ],
     "genie": [
       {
-        "rank": 31,
-        "song_title": "LOVE ATTACK",
+        "rank": 8,
+        "song_title": "With",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
-          "kind": "down",
-          "delta": 23
+          "kind": "up",
+          "delta": 25
         }
       },
       {
-        "rank": 33,
-        "song_title": "With",
+        "rank": 9,
+        "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
-          "kind": "down",
-          "delta": 24
+          "kind": "up",
+          "delta": 22
+        }
+      },
+      {
+        "rank": 25,
+        "song_title": "Pretty Girl",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-22 09:52",
+        "change": {
+          "kind": "new"
+        }
+      },
+      {
+        "rank": 27,
+        "song_title": "Deja Vu",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-22 09:52",
+        "change": {
+          "kind": "new"
+        }
+      },
+      {
+        "rank": 40,
+        "song_title": "백화요란 (Inside Out)",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2026-12-22 09:52",
+        "change": {
+          "kind": "new"
         }
       }
     ],
@@ -446246,7 +446807,7 @@ const SITE_DATA = {
         "rank": 7,
         "song_title": "With",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
           "kind": "same"
         }
@@ -446255,54 +446816,59 @@ const SITE_DATA = {
         "rank": 9,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
           "kind": "same"
         }
       },
       {
-        "rank": 14,
+        "rank": 15,
         "song_title": "Inside Out",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
-          "kind": "same"
+          "kind": "down",
+          "delta": 1
         }
       },
       {
-        "rank": 27,
+        "rank": 29,
         "song_title": "Pretty Girl",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
-          "kind": "same"
+          "kind": "down",
+          "delta": 2
         }
       },
       {
-        "rank": 36,
+        "rank": 34,
         "song_title": "Deja Vu",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
-          "kind": "same"
+          "kind": "up",
+          "delta": 2
         }
       },
       {
-        "rank": 82,
+        "rank": 92,
         "song_title": "Runaway",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
-          "kind": "same"
+          "kind": "down",
+          "delta": 10
         }
       },
       {
-        "rank": 108,
+        "rank": 124,
         "song_title": "Pinball",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
-          "kind": "same"
+          "kind": "down",
+          "delta": 16
         }
       }
     ],
@@ -446313,7 +446879,7 @@ const SITE_DATA = {
         "rank": 11,
         "song_title": "Inside Out",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
           "kind": "same"
         }
@@ -446322,7 +446888,7 @@ const SITE_DATA = {
         "rank": 14,
         "song_title": "With",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
           "kind": "same"
         }
@@ -446331,7 +446897,7 @@ const SITE_DATA = {
         "rank": 129,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
           "kind": "same"
         }
@@ -446340,7 +446906,7 @@ const SITE_DATA = {
         "rank": 152,
         "song_title": "Deja Vu",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
           "kind": "same"
         }
@@ -446363,7 +446929,7 @@ const SITE_DATA = {
         "rank": 5,
         "song_title": "With",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
           "kind": "same"
         }
@@ -446372,7 +446938,7 @@ const SITE_DATA = {
         "rank": 10,
         "song_title": "Inside Out",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
           "kind": "same"
         }
@@ -446381,7 +446947,7 @@ const SITE_DATA = {
         "rank": 11,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
           "kind": "same"
         }
@@ -446390,7 +446956,7 @@ const SITE_DATA = {
         "rank": 16,
         "song_title": "Pretty Girl",
         "artist_text": "RESCENE",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
           "kind": "same"
         }
@@ -446403,39 +446969,39 @@ const SITE_DATA = {
         "rank": 8,
         "song_title": "With",
         "artist_text": "리센느",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
           "kind": "same"
         }
       },
       {
-        "rank": 15,
+        "rank": 16,
         "song_title": "백화요란 (Inside Out)",
         "artist_text": "리센느",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
-          "kind": "up",
+          "kind": "down",
           "delta": 1
         }
       },
       {
-        "rank": 17,
+        "rank": 19,
         "song_title": "LOVE ATTACK",
         "artist_text": "리센느",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
-          "kind": "up",
-          "delta": 1
+          "kind": "down",
+          "delta": 2
         }
       },
       {
-        "rank": 59,
+        "rank": 60,
         "song_title": "Deja Vu",
         "artist_text": "리센느",
-        "checked_at": "2026-12-22 03:00",
+        "checked_at": "2026-12-22 09:52",
         "change": {
-          "kind": "up",
-          "delta": 2
+          "kind": "down",
+          "delta": 1
         }
       }
     ],
@@ -448760,6 +449326,15 @@ const SITE_DATA = {
       "published_at_raw": "2026-11-10T11:11:01Z"
     },
     {
+      "video_link": "https://www.youtube.com/watch?v=AGNx3m1KJOQ",
+      "video_title": "안녕하세요원이입니다잘부탁드립니다",
+      "author": "@narrrrrrrrrrrri",
+      "text": "원이가 마지막에 하는 말에서도 느껴짐 윤성원 피디가 스케쥴 다 맞춰주고 해라 그래 해주니까 늘 그렇게 맞춰줄 거라고 착각했나봄. 피디 연세대 출신에 성공한 채널도 이미 많고 성깔 좀 있어보이고 할 땐 어떻게든 해내는 돌진형 같던데 너무 큰 성공을 거두고 멤버들을 향한 애정으로 지금까지 더뮤즈의 말도 안되는 촬영 요구를 참아준거지 다른 채널이었음 진작 삔또 상해서 그만 뒀었을 것 같음ㅋㅋㅋ 기싸움 하다가 조진거지 11월부터 1월까지 단 하루도 스케쥴 못빼준다는게 말이 되냐.",
+      "like_count": 3808,
+      "published_at": "2026-12-20 20:55",
+      "published_at_raw": "2026-12-20T11:55:24Z"
+    },
+    {
       "video_link": "https://www.youtube.com/watch?v=PB_LhQF56S4",
       "video_title": "[SUB] Hello, We’re RESCENE! Nice to Meet You! | ZIP DAESUNG ep.117 RESCENE",
       "author": "@꼬부기-t2m6p",
@@ -449064,15 +449639,6 @@ const SITE_DATA = {
       "like_count": 3180,
       "published_at": "2026-11-01 19:23",
       "published_at_raw": "2026-11-01T10:23:45Z"
-    },
-    {
-      "video_link": "https://www.youtube.com/watch?v=p-K5HcmIJwI",
-      "video_title": "리센느의 마이데이트립 비하인드 (RESCENE My Daytrip Behind) | KBS WORLD TV",
-      "author": "@On_Rainy_Days",
-      "text": "새벽 2시에 비하인드라니 ㄷㄷ\n고생하신 피디님께 감사한입",
-      "like_count": 3180,
-      "published_at": "2026-09-08 02:51",
-      "published_at_raw": "2026-09-07T17:51:10Z"
     }
   ],
   "all_songs": [
