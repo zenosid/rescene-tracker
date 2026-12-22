@@ -1,5 +1,5 @@
 const SITE_DATA = {
-  "generated_at": "2026-12-22 16:09",
+  "generated_at": "2026-12-22 22:39",
   "operator_contact": "네이버 카페 '리시안셔스' '첸드' 쪽지",
   "refresh_interval_minutes": 30,
   "archive": [
@@ -447613,7 +447613,7 @@ const SITE_DATA = {
       {
         "date": "2026-12-24",
         "type": "기타",
-        "title": "2026 SBS 가요대전 30th (All Day)",
+        "title": "2026 SBS 가요대전 30th (07:30 AM)",
         "note": "출처: Mnet Plus 공식 스케줄",
         "is_estimated": false,
         "mention_count": 1
@@ -447629,7 +447629,31 @@ const SITE_DATA = {
       {
         "date": "2026-12-29",
         "type": "기타",
+        "title": "2026 MBC 가요대제전 사전 녹화 (01:00 AM)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2026-12-29",
+        "type": "기타",
         "title": "2026 MBC 방송연예대상 MC&시상자 (11:50 AM)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2026-12-30",
+        "type": "기타",
+        "title": "2026 MBC 가요대제전 미나미 스페셜 무대 사전 녹화 (05:00 AM)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2026-12-30",
+        "type": "기타",
+        "title": "2026 MBC 가요대제전 메이&제나 스페셜 무대 사전 녹화 (06:30 AM)",
         "note": "출처: Mnet Plus 공식 스케줄",
         "is_estimated": false,
         "mention_count": 1
@@ -447645,7 +447669,7 @@ const SITE_DATA = {
       {
         "date": "2026-12-31",
         "type": "기타",
-        "title": "2026 MBC 가요대제전 (All Day)",
+        "title": "2026 MBC 가요대제전 (11:50 AM)",
         "note": "출처: Mnet Plus 공식 스케줄",
         "is_estimated": false,
         "mention_count": 1
