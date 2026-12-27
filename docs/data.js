@@ -1,5 +1,5 @@
 const SITE_DATA = {
-  "generated_at": "2026-12-27 15:09",
+  "generated_at": "2026-12-27 21:49",
   "operator_contact": "네이버 카페 '리시안셔스' '첸드' 쪽지",
   "refresh_interval_minutes": 30,
   "archive": [
@@ -456300,6 +456300,14 @@ const SITE_DATA = {
         "date": "2026-12-31",
         "type": "기타",
         "title": "2026 MBC 가요대제전 (11:50 AM)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
+        "date": "2027-01-02",
+        "type": "방송",
+        "title": "MBC <전지적 참견 시점> (02:10 PM)",
         "note": "출처: Mnet Plus 공식 스케줄",
         "is_estimated": false,
         "mention_count": 1
