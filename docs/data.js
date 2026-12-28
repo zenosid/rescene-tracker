@@ -1,5 +1,5 @@
 const SITE_DATA = {
-  "generated_at": "2026-12-28 11:30",
+  "generated_at": "2026-12-28 14:14",
   "operator_contact": "네이버 카페 '리시안셔스' '첸드' 쪽지",
   "refresh_interval_minutes": 30,
   "archive": [
