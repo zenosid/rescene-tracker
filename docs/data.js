@@ -1,5 +1,5 @@
 const SITE_DATA = {
-  "generated_at": "2026-12-28 19:08",
+  "generated_at": "2026-12-29 00:49",
   "operator_contact": "네이버 카페 '리시안셔스' '첸드' 쪽지",
   "refresh_interval_minutes": 30,
   "archive": [
@@ -458017,6 +458017,14 @@ const SITE_DATA = {
         "mention_count": 1
       },
       {
+        "date": "2026-12-30",
+        "type": "공연",
+        "title": "2026 SBS 연예대상 축하 공연 (11:50 AM)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
+      {
         "date": "2026-12-31",
         "type": "기타",
         "title": "2026 MBC 가요대제전 (11:50 AM)",
@@ -460648,42 +460656,42 @@ const SITE_DATA = {
       "type": "데뷔",
       "name": "데뷔 3주년",
       "date": "2027-03-26",
-      "d_day": 88
+      "d_day": 87
     },
     {
       "type": "생일",
       "name": "원이 생일",
       "member": "원이",
       "date": "2027-05-25",
-      "d_day": 148
+      "d_day": 147
     },
     {
       "type": "생일",
       "name": "미나미 생일",
       "member": "미나미",
       "date": "2027-11-29",
-      "d_day": 336
+      "d_day": 335
     },
     {
       "type": "생일",
       "name": "리브 생일",
       "member": "리브",
       "date": "2027-10-11",
-      "d_day": 287
+      "d_day": 286
     },
     {
       "type": "생일",
       "name": "메이 생일",
       "member": "메이",
       "date": "2027-08-19",
-      "d_day": 234
+      "d_day": 233
     },
     {
       "type": "생일",
       "name": "제나 생일",
       "member": "제나",
       "date": "2027-11-27",
-      "d_day": 334
+      "d_day": 333
     }
   ],
   "trophies": [
