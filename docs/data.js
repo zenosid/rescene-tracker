@@ -1,12 +1,728 @@
 const SITE_DATA = {
-  "generated_at": "2027-01-02 23:09",
+  "generated_at": "2027-01-03 04:33",
   "operator_contact": "네이버 카페 '리시안셔스' '첸드' 쪽지",
   "refresh_interval_minutes": 30,
   "archive": [
     {
+      "date": "2027-01-03",
+      "date_display": "2027년 01월 03일",
+      "items": [
+        {
+          "title": "리센느 미나미 나이 본명 국적 가족 학력 키 MBTI 소속사 프로필 총정....",
+          "link": "https://blog.naver.com/kevinchoi0116/224540945289",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 야구왕",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "전참시 431회(2027년 1월 2일) 내용 총정리: 리센느 가오슝 110만 원 회....",
+          "link": "https://blog.naver.com/idplus0002/224540957658",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 여노여누아비",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "'전참시' 리센느, 빗속 무대 여파 미나미 몸살 강행 출연·원이 심한 ....",
+          "link": "https://blog.naver.com/ahn10005/224540970960",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 상상이네 스타·연예인 직캠 일상",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "원이",
+            "미나미"
+          ]
+        },
+        {
+          "title": "리센느 차 안에서 다 같이 뜯어먹은 그 노란 젤리! 효연·유리까지 ....",
+          "link": "https://blog.naver.com/woriappa/224540982944",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 살림연구소",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "전지적 참견 시점 431회 리센느 가오슝 110만 원 회식, 박주현 현실 삼....",
+          "link": "https://blog.naver.com/sosoissue-/224540974566",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 소소:)",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "전지적참견시점 리센느, 차에서 먹던 전참시 샐러드젤리 정체",
+          "link": "https://blog.naver.com/euene1111/224537323752",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 보는 사람",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "[연예] '전참시' 리센느, 대만 야시장 떴다... 꾸대표 개인카드 꺼냈....",
+          "link": "https://blog.naver.com/parkcckr/224541008343",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · Ptrannews",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "전참시 리센느 노란 젤리 메디슨벨 샐러디컬 한입샐러드 칼로리 성....",
+          "link": "https://blog.naver.com/hhandymade/224541019398",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · Hhandy made",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "CU × 리센느 14종 띠부씰 190종 도감 총정리｜출시일·가격·이벤트 한....",
+          "link": "https://blog.naver.com/sohwakcute/224541022715",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 소소하지만 확실한 귀여움님의 블로그",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이 녹화 불참 이유? 전참시 출연 화제 속 팬들 걱정과 응원....",
+          "link": "https://blog.naver.com/its679/224541024500",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 스타캐스터",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 전참시 431회, 꾸대표 110만 원 만찬과 가오슝 시상식 비하인....",
+          "link": "https://blog.naver.com/stilladreamer/224541027370",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 꿈꾸는어른 | 일상·라이프 매거진",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 ‘전참시’ 110만 원 식사, 가오슝에서 무슨 일이?",
+          "link": "https://blog.naver.com/wlfru1/224541059708",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · STAR ON | K-POP 매거진",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 프로필 멤버 나이 키 고향 학력 재산 사건사고… 향기를 음....",
+          "link": "https://blog.naver.com/love42happy/224541072621",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 정보 가이드",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "눈에 5개 넘게라니.. 녹화에 끝내 못 나온 리센느 원이, 선글라스까....",
+          "link": "https://blog.naver.com/wellnessbite_367/224541088275",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · Heartbeat Journal",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "전참시 리센느가 대만 가오슝에서 먹은 야채 젤리? 샐러드 젤리? 오....",
+          "link": "https://blog.naver.com/afteroffice_note/224541090358",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 회사밖노트",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "전참시 보고 뜬 줄 알았는데? 멜론 1위 찍고 거제 야호까지 리센느 ....",
+          "link": "https://blog.naver.com/gabe33/224541094920",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 루나씨 연예살롱",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이 다래끼, 한쪽 눈 5개에 선글라스 쓴 이유",
+          "link": "https://blog.naver.com/story2berry/224541104233",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · story2berry의 경제, 부동산 내러티브",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "전지적 참견 시점 431회 리센느 110만 원 만찬·박주현 K-장녀 동거, 432....",
+          "link": "https://blog.naver.com/psm100486/224541102332",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 어흥TV",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이 전참시 불참, 다래끼 이어 감기",
+          "link": "https://blog.naver.com/catch_moment/224541114180",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 순간캐치",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이 선글라스 무대, 알고 보니 다래끼 5개.. 인사할 때마다 ....",
+          "link": "https://blog.naver.com/dailyhotpick/224541125746",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · dailyhotpickㅣ오늘의 이슈",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "전지적 참견 시점 리센느 가오슝 코스요리 먹방과 연예대상 비하인....",
+          "link": "https://blog.naver.com/mwoba_today/224541127832",
+          "source_type": "community",
+          "source_name": "네이버 블로그 · 요즘 뭐 봐?",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "실시간 전참시 리센느~",
+          "link": "https://cafe.naver.com/prodream9/62707",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 공식 팬카페 '리마인(REMINE)'",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "[가요대제전] RESCENE (리센느) – INTRO+UhUh+백화요란 FullCam | 2026 GayoDaejejeon | MBC....",
+          "link": "https://cafe.naver.com/ddubcafe/136275",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 뚜엔밥",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 대만에서 110만원 밥 플렉스 ㄷㄷㄷ근데 미나미는 ㅠㅠ",
+          "link": "https://cafe.naver.com/daisopeople/79",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 다이소 피플",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "가오슝 여행 코스, 리센느가 방문한 야시장과 명소 추천",
+          "link": "https://cafe.naver.com/2dayskr/43656",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 투데이즈케이알",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "❌❌❌리센느까지 부른 의령, '부자 1번지'의 통 큰 섭외‘부자 1번지’라는....",
+          "link": "https://cafe.naver.com/jmsong0829/78562",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 미래의 세계와 건축 설계",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "미나미 주간인기상 투표",
+          "link": "https://cafe.naver.com/re5cene/184415",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
+          "title": "전참시 리센느 아니고 리센너 아니고 리센..",
+          "link": "https://cafe.naver.com/re5cene/184420",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "뒤늦은 안원잘부 다이어리 (ver.Woni)",
+          "link": "https://cafe.naver.com/re5cene/184426",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "[주末머니] 리센느 '안원잘부' 신화에도…\"엔터, 빅4 시스템이 이긴다\"고?",
+          "link": "https://cafe.naver.com/tkdska3/506780",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 주식으로미래를여는사람들",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "270102 MBCkpop 트위터 리센느 사진 업데이트",
+          "link": "https://cafe.naver.com/re5cene/184428",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "시즌그리팅 미나미->리브 교환 하실분!",
+          "link": "https://cafe.naver.com/re5cene/184429",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 리센느 (RESCENE) 대표 팬카페 '리시안셔스'",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "리브",
+            "미나미"
+          ]
+        },
+        {
+          "title": "폭우 맞고 무대 선 리센느, 원이는 결국 불참",
+          "link": "https://cafe.naver.com/orbric/34004",
+          "source_type": "community",
+          "source_name": "네이버 카페 · 오브릭 - 스포츠 데이터 분석 플랫폼 (orbric.xyz)",
+          "time": "04:32",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 해외 활동 공개…“내년에도 한 건 하자” - 재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80QXBsVmZpVkwzYW5tM2lxMEVEbHE0RWxSY0Jnb1VGbXIxeDdlYmNUdG9ZM0p6WURLcEdIYmlFbGtRLVB3cXpuSkF2QQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "04:02",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "\"연예인병 오해할까 봐\" 리센느 원이, 다래끼에 선글라스 쓰고 해명",
+          "link": "https://www.mt.co.kr/entertainment/2027/01/03/2027010303062078132",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "03:20",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, ‘전참시’ 녹화 불참한 사연 “심한 감기+다래끼” - iMBC 연예",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwR1dlYU8yOUJ6RzJOUW9EMkJWMUVmOHhFWG5PTlRBZDFheUhMUWx5Mk9JU0t1VU90Y2tWOElaNWRJbjFRN0E0ZU5iTHNabFVfYlNGS0Z3WXdZV0hkNHRTbg?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "01:42",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "전참시 리센느, 방송연예대상 2관왕…활동 폭 넓혔다 - 재경일보",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mNG92Z1U5dUdYV2VlZXVhSmJlZEl6VDN4MDcwY1g1UFdVUlBrcWw2ejRTQ1JweGV1X1dLTjVrdWk2TzhhOXc1bENKaw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "00:48",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "'전참시' 리센느 원이, 감기로 녹화 불참⋯\"연예인병 오해할까 걱정\" - 이투데이",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55amt4N0JwdzFwa05xM2xuWG5JZk03NDRhOFBIb1JnQ3pVbVB4WUE5Vm12SlVkcmt6OFJFOTJUM2FONHU3aTRROERWNmJsaEFzSGc5ZUtfVkQzTmw1UjE2YWg4aWtsYmx4Z1RnNFBtLWx6RWlH?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "00:45",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 다래끼 5개에 선글라스 착용…연예인병 오해 걱정 - 메디컬투데이",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94MzBRcmZIdGZZblNONlo0UDQ1SzBlcGQ0YlUtM2NQaFV3bm9KMVprOUZNbm5nTVNieE5OVGVrSjd3OUlEZHBXc0ZncnhYUXJLUHlVSVRoWWJFNFBOeFRwZl9EdEFSbmRhbkhuZA?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "00:28",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 제나, 친오빠 질문에 깊은 한숨…일동 폭소(전참시)[TV캡처]",
+          "link": "http://www.stoo.com/article.php?aid=110668262142",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "00:28",
+          "category": "기타",
+          "members": [
+            "제나"
+          ]
+        },
+        {
+          "title": "“연예인병 NO” 리센느 원이, 다래끼 탓 선글라스 쓴 후 다급한 해명 (‘전참시’) [종합] - MHN스포츠",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Fa01QY1JrVXE0dmdnaVhZQjVoeE1rRy1iN1B1NjhNU19hdlN5a3FiTVJsSTk0c1lFMXZ4NXNRVTdjY0hkU2ZOZGNmZW1QSzd0c29yMVlxZ0I3ZjRyeGFhNUxodw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "00:27",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 유재석 축하에 감격 \"우리를 아신다고?\"('전참시') - OSEN",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSNWpiU29ueDJoeG1seXZ0OEdfWEtFcUgzM3plT0RYMW5URjJmdXMxU1VoSWhrUURSdURyZFdNQ0hjX1JMb2Y0UzM2Y1ZuWll3VkpCYw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "00:19",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "\"연예인병 NO\" 리센느 원이, 다래끼 탓 선글라스 쓴 후 다급한 해명 ('전...",
+          "link": "https://mhnse.com/news/articleView.html?idxno=1763181",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "00:15",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "연예대상 2관왕 리센느 원이, 유재석 축하에 “우리를 아신다고?” 감격(전참시) - 뉴스엔",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wenA1T0wzNjNENmFETnhJc1J3MlZZVU9NZDZuRVAzSUtyQjhSZ0ptOV9XSFNkcjlFTUI4UGc1eDVNc2pDc2hzbDNPcFJzM3RLZlYza1Q4NC1EZTVWRG5iYmFQZkN2UQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "00:14",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "연예대상 2관왕 리센느 원이, 유재석 축하에 “우리를 아신다고?” 감격...",
+          "link": "https://www.newsen.com/news_view.php?uid=202701022255406110",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "00:14",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "\"이게 에피타이저?\" 리센느, 꾸대표 찬스..가오슝서 110만원 코스요리 먹방 [전참시][별별TV] - 스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS0tsZ1F2dnpWM1g4MlJxaU9VZHNjNFJPZzRHcjNpZ2FmZWRvS0RkV2RwdnhHREpsWDhFdEdybVFTOFYtaDVzcXpBSG14RkxkV1EzZElWS1dRWVdMUVpyZk9IUXdQYkNmMDU0MXFta0Y1TjRKcFN2ajFSdzBwQ24zZg?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "00:08",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "\"이게 에피타이저?\" 리센느, 꾸대표 찬스..가오슝서 110만원 코스요리 먹...",
+          "link": "https://www.starnewskorea.com/broadcast-show/2027/01/03/2027010223205536323",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "00:08",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "전참시 리센느, 가오슝서 만난 뜻밖의 '야호'…110만원 만찬까지",
+          "link": "https://www.cbci.co.kr/news/articleView.html?idxno=640789",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "00:06",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "전참시 리센느, 대만 가오슝서 만난 뜻밖의 ‘야호’…110만원 만찬까지 - CBC뉴스",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92aVZwd1h0SUlfbE9KS24wdGRsclRCaTBsM2VvM0QwZ0czU0VVVVE1RzdVbHNwZl9KS2lsZTg5YlYyelJXbkQ3RHRBR0RLZm9EUjJWZDlrTUpzX25ick03ZWt4R05QZTRx?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "00:05",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이, 건강 악화로 녹화 불참했는데…'연예인병' 오해 걱정 ('전...",
+          "link": "https://www.tenasia.co.kr/article/2027010261124",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "00:04",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느, 한국에서만 대박 아니었네···대만 현지에서도 팬 속출('전참...",
+          "link": "http://www.osen.co.kr/article/G1112931571",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "00:00",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        }
+      ]
+    },
+    {
       "date": "2027-01-02",
       "date_display": "2027년 01월 02일",
       "items": [
+        {
+          "title": "리센느, 한국에서만 대박 아니었네···대만 현지에서도 팬 속출('전참시') - Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQODI1RzZlRFZaZHlTM3JkUDlIdEFFQ2ktT3ktNDV0UmJhVmdvOTJLRURTVUJXV0xSYmFwNm4zM0JCQnBxT19Bd1UyWGJuX21XelYyeGp4VTlmOVE5ZFFYblhMOUNVNlBCVGdLcXlTOTJ4dlYybUVwazZZYko4eHkxVWNkUUd4eFU2VGY1MDJrNm5VamvSAacBQVVfeXFMTnBHb1NONWNnVWtIRUtXRE9nVElEWEl4S1ZyWVMtRXFza3JmMks3VDd3N2l2bWUxUGh2X0lsWkxLa1N5cmx5cF9KNFhINjFBbGFyelpSVUVFOXlxdWRhaExBbWFtSmRUY3dRY2RxWnlScXRHeGdiRFBMS0E5cl8yUjJQVm0zSVg2UXFYMEg2TFIyZGJaNVRyZGlJTHpRNTJWWS1GS3R3cnc?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "23:59",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "'선글라스 무대' 리센느 원이, 다래끼 5개 났는데도 겸손했다 \"선배님들...",
+          "link": "http://www.osen.co.kr/article/G1112931570",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "23:57",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "'선글라스 무대' 리센느 원이, 다래끼 5개 났는데도 겸손했다 \"선배님들이 괜찮다고 해\"('전참시') - OSEN",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12a1czelkwWWNrRTFmZHNMUGZ4OTh4NDFocHdoYVAwUzFmeXRZdDFXMnUxMXhlNU54MFFudFRhLVBfbVIwN3F0TVNrZUU2NXRNc1NB?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "23:56",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 원이, 한쪽 눈에만 다래끼 5개...대만서 시상식 앞두고 병원行 - 스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX0pfbnhpbzJHdjVPb1JHenVrbGkwM0VlODRqeFhxQS1nVjFyd2pfMzRkVU42eEpzUEh3YzFJakszRG1UUW5qQUVNOUhPT2ZUOGNyYWJfaVdvd25CalR6bi04dWJiM2JyZzM1cHMtWXZPSTVONXpUMENkTDIxMmFmLVR6VlQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "23:54",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "'전참시' 리센느 원이, 건강 문제로 불참…\"연예인병 오해받을까 걱정\"...",
+          "link": "http://www.stoo.com/article.php?aid=110668043766",
+          "source_type": "news",
+          "source_name": "네이버 뉴스",
+          "time": "23:54",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "'전참시' 리센느, 한 끼 110만 원 플렉스…가오슝 울린 '야호' - 제민일보",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKb0FST3ZLeURzaUdqcGRMVEZBZ3pkLU1TT1FEb2dQYV9vb18teG9WRlR1R1FKckRfVkRBYUxYUXRlbzVCbkdfdThBYmI2YzMzUEpWeVpCQ05ZbjRnNHNwRkg3bXFFU0U?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "23:45",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
+          "title": "리센느 원이, 건강상 이유로 녹화 불참…미나미도 “몸살” (‘전참시’) - MHN스포츠",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45c0R0blhwWUVBU1FDV2NIZXJqNmthSzN5SnRhcHp4dnRNNjdDa3VJSF80U1BpYVozYnl3Z2p4T1E1cndnOVBFMVVYNU03T3VGemFrVzBtUm5lRXNKZHdqRVhGVQ?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "23:42",
+          "category": "기타",
+          "members": [
+            "원이",
+            "미나미"
+          ]
+        },
+        {
+          "title": "“다래끼 5개” 리센느 원이, 심각하게 안 좋은 몸에도 연예인병 오해 걱정했다니(전참시) - 뉴스엔",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZSm9MVVZwZGdPNjhTSTlCQm8tTjNjSE1WRkhLWFp4X3VrTmJqVTQ0MUZmVko5RUJNY3ZjREcyeWtzTkozSm40UnhidEcyZ1l5R0ZWYVpnVGszRU9MRXhybHNkUFFOdw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "23:41",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느, 폭우 맞으며 무대 올랐다가 감기 몸살…원이는 결국 '전참시' 불참 - 스포츠조선",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMGJhazBteThBUmlFa2V4SWN0NDRaUzFzQXJKRkZuSVd2NnBWWDlROHlxSVp5Tk1SUk80NV9LMmg3Tl9HLXJiWGdHNUJyZ2pZY2VUamx4WHhhUjdOTTJRYklqZzdvOUdGdXlVVklQLWgyN1p2LVJaOUt6ekRQMTRsaGJzTkE?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "23:34",
+          "category": "기타",
+          "members": [
+            "원이"
+          ]
+        },
+        {
+          "title": "리센느 메이·제나, 미자 탈출 기념으로 하고 싶은 것 \"치맥·노래방 10시 넘어 가기\"('전참시') - Chosunbiz",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUkJrUlZWUXNaUWpOMjBuNEp6ME9JVW9WVmJkVkoxdi11ZTlKeDVtQXpEVHUwR3lNbXdhOXdyQktRVUZKUjNhS1N6YURxaEFRZ2U2SFV1RGVrZXZzQ292ZU5MNGxaM0lSWFYtelpzTkhfUkV3and1UjRyNWxEM25SZTFxNHhjY2ZDSkNCSUFBWFVCUUXSAacBQVVfeXFMTVI4SW5ZamFfOHV1OHVWVDN4eFJEMGM4dElVdXROMjEzR3hGc0theG5ZT3AxMFZLRDd1U0xVUkwwdzREZHluZlJhcEdOQzM1ME8xcFRUWlNDTlZncS1FSXZlQXA3TGZCbGkyRmVSSHFPTGZlUFMzeFlnSHpNdHlFdGFYTUZDMUMyUWtZZG04T1hDT2FwYTQ4X3drLVktSzRjUHFKQ25SNEU?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "23:32",
+          "category": "기타",
+          "members": [
+            "메이",
+            "제나"
+          ]
+        },
+        {
+          "title": "\"꼭 나와야\" 리센느 미나미, 몸살에도 스케줄 소화..원이는 결국 불참 [전참시] - 스타뉴스",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMHpqWlhwdjdtUjNocFpiMDg1eC1DaDB1Y0ZRNmtvdTNKMnZ6OEpnQUxDMjBVTXV2aXZOWVBoRnp0Nmg2V0Vpa2NRTllNaHNWcnNfUl9xYi01d3FkN1pxbTZxQXlMNFpsbE9OMzdjOWhVMUVUVUhQcFc0M3ZmaWczbg?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "23:30",
+          "category": "기타",
+          "members": [
+            "원이",
+            "미나미"
+          ]
+        },
+        {
+          "title": "리센느 막내즈 제나 메이, 성인 됐다 “술 마실 수 있어, 치맥 맛 궁금”(전참시) - 뉴스엔",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJU0RFN1JscEZUYnZZd2RldGtOZ040YmljM1JiekdZZ0pQSWhscV91VmMwT1lTdF9PamNPT0gwREVvZjFmeVlqMVhCZGVCUTY2cWtsenpQRmNvMDhhT2RwUE1nOE9wZw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "23:30",
+          "category": "기타",
+          "members": [
+            "메이",
+            "제나"
+          ]
+        },
+        {
+          "title": "[가요대제전] RESCENE (리센느) – INTRO+UhUh+백화요란 FullCam | 2026 GayoDaejejeon | MBC261231",
+          "link": "https://www.youtube.com/watch?v=OSUiPalbnGM",
+          "source_type": "youtube_collab",
+          "source_name": "음악중심",
+          "time": "23:20",
+          "category": "외부컨텐츠",
+          "members": [
+            "전체"
+          ]
+        },
         {
           "title": "커플상인데 셋이요? 리센느 원이, 이선민·유영우와 나란히 수상",
           "link": "https://blog.naver.com/econcolumn/224539127702",
@@ -390,6 +1106,17 @@ const SITE_DATA = {
           ]
         },
         {
+          "title": "리센느, 대만서 특별한 보상...‘꾸대표’가 쏜 110만 원 만찬 - 한국연예스포츠신문",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53WXhUcVFzNHlEVmJLYWw4d0VFdUpldjl0dy1yalZIbDNqZ29GNVdJUXdHWkJYVWpTaGRQYmk3dXd3SG9YdVdqaVFUOWJ2bUVMQ1FTOVJPY2RYWXFuVDAxSlQxRFFaV05YMnc?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "16:32",
+          "category": "기타",
+          "members": [
+            "전체"
+          ]
+        },
+        {
           "title": "되고파 2027년 네 최애",
           "link": "https://www.youtube.com/watch?v=0GEAgUgAuXA",
           "source_type": "youtube",
@@ -667,6 +1394,17 @@ const SITE_DATA = {
           "category": "기타",
           "members": [
             "리브"
+          ]
+        },
+        {
+          "title": "리센느, 한 끼 식사에 든 비용만 110만 원? 초호화 코스 요리에 벅찬 마음 (전참시) - 픽콘",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kbTZ6bUtlQVdLemxaTXVYYk96ellOX1JQSVNQYTdnSTA2NmtabS15WVlBRTdKeVhNcEdfNllOOVVhNnl4UnRyWjB6YWF6WVRPc18taTVxT3haR0JXYTlsRGpVYXE0SVhGTFZVTC1kamNoa3U5cW1TOV9B?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "15:51",
+          "category": "기타",
+          "members": [
+            "전체"
           ]
         },
         {
@@ -3440,6 +4178,17 @@ const SITE_DATA = {
           ]
         },
         {
+          "title": "‘전참시’ 리센느 미나미, 대만 공연장까지 챙겨 간 간식 화제 - 이코노미스트",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81cmRJU002ekFLa0ZRU0lGN0Mtc2pwTWUzTW50LTBrak01TXYwTTM5ejhncHBCUllrZ054ZlY3aVE0N1VTZXNuNEY4RVNfaDBnVVBrTW5ILTlmYVVybmlXQl9B?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "17:00",
+          "category": "기타",
+          "members": [
+            "미나미"
+          ]
+        },
+        {
           "title": "딸 '특혜 논란'에 무대 취소한 이지혜…리센느 공연 보더니 - 한국경제",
           "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5DMmk1eHpWVExmN2FobXdUenhWM3ZmaDJWQ2FodEJMQXRNTkxBbmZjVHhRSHJXNXlEdnVaMXFudXNXMGM2MFJHZjMwQkcxUTA5UjU3bmRhWl9MQQ?oc=5",
           "source_type": "news",
@@ -6137,6 +6886,17 @@ const SITE_DATA = {
           "category": "기타",
           "members": [
             "리브"
+          ]
+        },
+        {
+          "title": "[ET포토] 리센느 메이, '청량한 모습' - 전자신문",
+          "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5lbTJlc2V5Y0Y0RnRmMDNEZmR5WGk2YnJGa2xwRDBBMzZiVTJsdE1KUmg5OFRNR0VNODAtMjNya3hyZEtVY0ZselZRb3JtZw?oc=5",
+          "source_type": "news",
+          "source_name": "구글 뉴스 - 리센느",
+          "time": "00:47",
+          "category": "기타",
+          "members": [
+            "메이"
           ]
         },
         {
@@ -466215,115 +466975,95 @@ const SITE_DATA = {
     ],
     "genie": [
       {
-        "rank": 10,
+        "rank": 33,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
           "kind": "down",
-          "delta": 3
+          "delta": 23
         }
       },
       {
-        "rank": 11,
+        "rank": 34,
         "song_title": "With",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
           "kind": "down",
-          "delta": 1
-        }
-      },
-      {
-        "rank": 46,
-        "song_title": "Pretty Girl",
-        "artist_text": "RESCENE (리센느)",
-        "checked_at": "2027-01-02 23:09",
-        "change": {
-          "kind": "down",
-          "delta": 26
-        }
-      },
-      {
-        "rank": 50,
-        "song_title": "Deja Vu",
-        "artist_text": "RESCENE (리센느)",
-        "checked_at": "2027-01-02 23:09",
-        "change": {
-          "kind": "down",
-          "delta": 24
+          "delta": 23
         }
       }
     ],
     "bugs": [
       {
-        "rank": 7,
+        "rank": 9,
         "song_title": "With",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
-          "kind": "up",
-          "delta": 1
+          "kind": "down",
+          "delta": 2
         }
       },
       {
-        "rank": 17,
+        "rank": 13,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
-          "kind": "down",
-          "delta": 5
+          "kind": "up",
+          "delta": 4
         }
       },
       {
-        "rank": 23,
+        "rank": 20,
         "song_title": "백화요란 (Inside Out)",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
-          "kind": "down",
-          "delta": 1
+          "kind": "up",
+          "delta": 3
         }
       },
       {
-        "rank": 34,
+        "rank": 31,
         "song_title": "Deja Vu",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
           "kind": "up",
-          "delta": 23
+          "delta": 3
         }
       },
       {
-        "rank": 38,
-        "song_title": "Pinball",
-        "artist_text": "RESCENE (리센느)",
-        "checked_at": "2027-01-02 23:09",
-        "change": {
-          "kind": "up",
-          "delta": 56
-        }
-      },
-      {
-        "rank": 72,
+        "rank": 62,
         "song_title": "Pretty Girl",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
-          "kind": "down",
-          "delta": 21
+          "kind": "up",
+          "delta": 10
         }
       },
       {
-        "rank": 73,
+        "rank": 68,
+        "song_title": "Pinball",
+        "artist_text": "RESCENE (리센느)",
+        "checked_at": "2027-01-03 04:32",
+        "change": {
+          "kind": "down",
+          "delta": 30
+        }
+      },
+      {
+        "rank": 81,
         "song_title": "Runaway",
         "artist_text": "RESCENE (리센느)",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
-          "kind": "up",
-          "delta": 19
+          "kind": "down",
+          "delta": 8
         }
       }
     ],
@@ -466332,7 +467072,7 @@ const SITE_DATA = {
         "rank": 9,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
           "kind": "same"
         }
@@ -466341,7 +467081,7 @@ const SITE_DATA = {
         "rank": 10,
         "song_title": "With",
         "artist_text": "RESCENE",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
           "kind": "same"
         }
@@ -466350,7 +467090,7 @@ const SITE_DATA = {
         "rank": 24,
         "song_title": "Inside Out",
         "artist_text": "RESCENE",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
           "kind": "same"
         }
@@ -466359,7 +467099,7 @@ const SITE_DATA = {
         "rank": 35,
         "song_title": "Deja Vu",
         "artist_text": "RESCENE",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
           "kind": "same"
         }
@@ -466368,7 +467108,7 @@ const SITE_DATA = {
         "rank": 36,
         "song_title": "Pretty Girl",
         "artist_text": "RESCENE",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
           "kind": "same"
         }
@@ -466377,7 +467117,7 @@ const SITE_DATA = {
         "rank": 152,
         "song_title": "Runaway",
         "artist_text": "RESCENE",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
           "kind": "same"
         }
@@ -466386,7 +467126,7 @@ const SITE_DATA = {
         "rank": 165,
         "song_title": "Pinball",
         "artist_text": "RESCENE",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
           "kind": "same"
         }
@@ -466399,17 +467139,16 @@ const SITE_DATA = {
         "rank": 7,
         "song_title": "Inside Out",
         "artist_text": "RESCENE",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
-          "kind": "down",
-          "delta": 1
+          "kind": "same"
         }
       },
       {
         "rank": 9,
         "song_title": "With",
         "artist_text": "RESCENE",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
           "kind": "same"
         }
@@ -466418,20 +467157,18 @@ const SITE_DATA = {
         "rank": 65,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
-          "kind": "up",
-          "delta": 7
+          "kind": "same"
         }
       },
       {
         "rank": 119,
         "song_title": "Deja Vu",
         "artist_text": "RESCENE",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
-          "kind": "up",
-          "delta": 29
+          "kind": "same"
         }
       }
     ],
@@ -466452,7 +467189,7 @@ const SITE_DATA = {
         "rank": 5,
         "song_title": "With",
         "artist_text": "RESCENE",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
           "kind": "same"
         }
@@ -466461,7 +467198,7 @@ const SITE_DATA = {
         "rank": 10,
         "song_title": "Inside Out",
         "artist_text": "RESCENE",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
           "kind": "same"
         }
@@ -466470,7 +467207,7 @@ const SITE_DATA = {
         "rank": 11,
         "song_title": "LOVE ATTACK",
         "artist_text": "RESCENE",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
           "kind": "same"
         }
@@ -466479,7 +467216,7 @@ const SITE_DATA = {
         "rank": 16,
         "song_title": "Pretty Girl",
         "artist_text": "RESCENE",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:32",
         "change": {
           "kind": "same"
         }
@@ -466489,10 +467226,10 @@ const SITE_DATA = {
     "youtube_jp": [],
     "apple_music_kr": [
       {
-        "rank": 11,
+        "rank": 10,
         "song_title": "With",
         "artist_text": "리센느",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:33",
         "change": {
           "kind": "up",
           "delta": 1
@@ -466502,7 +467239,7 @@ const SITE_DATA = {
         "rank": 15,
         "song_title": "LOVE ATTACK",
         "artist_text": "리센느",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:33",
         "change": {
           "kind": "same"
         }
@@ -466511,30 +467248,28 @@ const SITE_DATA = {
         "rank": 22,
         "song_title": "백화요란 (Inside Out)",
         "artist_text": "리센느",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:33",
+        "change": {
+          "kind": "same"
+        }
+      },
+      {
+        "rank": 61,
+        "song_title": "Deja Vu",
+        "artist_text": "리센느",
+        "checked_at": "2027-01-03 04:33",
         "change": {
           "kind": "up",
           "delta": 1
         }
       },
       {
-        "rank": 62,
-        "song_title": "Deja Vu",
-        "artist_text": "리센느",
-        "checked_at": "2027-01-02 23:09",
-        "change": {
-          "kind": "up",
-          "delta": 5
-        }
-      },
-      {
         "rank": 84,
         "song_title": "Pretty Girl",
         "artist_text": "리센느",
-        "checked_at": "2027-01-02 23:09",
+        "checked_at": "2027-01-03 04:33",
         "change": {
-          "kind": "up",
-          "delta": 8
+          "kind": "same"
         }
       }
     ],
@@ -466555,14 +467290,6 @@ const SITE_DATA = {
   },
   "schedule": {
     "upcoming": [
-      {
-        "date": "2027-01-02",
-        "type": "방송",
-        "title": "MBC <전지적 참견 시점> (02:10 PM)",
-        "note": "출처: Mnet Plus 공식 스케줄",
-        "is_estimated": false,
-        "mention_count": 1
-      },
       {
         "date": "2027-01-10",
         "type": "기타",
@@ -466629,6 +467356,14 @@ const SITE_DATA = {
       }
     ],
     "past": [
+      {
+        "date": "2027-01-02",
+        "type": "방송",
+        "title": "MBC <전지적 참견 시점> (02:10 PM)",
+        "note": "출처: Mnet Plus 공식 스케줄",
+        "is_estimated": false,
+        "mention_count": 1
+      },
       {
         "date": "2026-12-31",
         "type": "기타",
@@ -469235,42 +469970,42 @@ const SITE_DATA = {
       "type": "데뷔",
       "name": "데뷔 3주년",
       "date": "2027-03-26",
-      "d_day": 83
+      "d_day": 82
     },
     {
       "type": "생일",
       "name": "원이 생일",
       "member": "원이",
       "date": "2027-05-25",
-      "d_day": 143
+      "d_day": 142
     },
     {
       "type": "생일",
       "name": "미나미 생일",
       "member": "미나미",
       "date": "2027-11-29",
-      "d_day": 331
+      "d_day": 330
     },
     {
       "type": "생일",
       "name": "리브 생일",
       "member": "리브",
       "date": "2027-10-11",
-      "d_day": 282
+      "d_day": 281
     },
     {
       "type": "생일",
       "name": "메이 생일",
       "member": "메이",
       "date": "2027-08-19",
-      "d_day": 229
+      "d_day": 228
     },
     {
       "type": "생일",
       "name": "제나 생일",
       "member": "제나",
       "date": "2027-11-27",
-      "d_day": 329
+      "d_day": 328
     }
   ],
   "trophies": [
